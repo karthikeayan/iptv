@@ -21,6 +21,8 @@ https://streamer-jv9.pages.dev/italy/nickjr.m3u
 http://102.129.186.182:81/nick/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.it@SD" group-title="Lifestyle",DMAX (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="DMAX.it@HD" group-title="Lifestyle",DMAX HD (720p)
+http://102.129.186.182:81/dmax/index.m3u8
 #EXTINF:-1 tvg-id="HGTV.it@SD" group-title="Lifestyle",HGTV (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" group-title="Outdoor",Peer TV South Tyrol (1280p)
