@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="PBSRetro.us@SD" group-title="Classic",PBS Retro (1080p) [Geo-blocked]
+https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RetroCrush.us@SD" group-title="Classic",RetroCrush (1080p)
+https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RetroCrush.us@SD" group-title="Classic",RetroCrush (1080p)
+https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="RetroCrush.us@SD" group-title="Classic",RetroCrush (1080p)
+https://linear-899.frequency.stream/mt/vizio/899/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="TheArchive.us@SD" group-title="Classic",The Archive (1080p)
+https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="TheCarolBurnettShow.us@SD" group-title="Classic",The Carol Burnett Show (1080p)
+https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="TheLoop.us@SD" group-title="Classic",The Loop (1080p)
+https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8
+#EXTINF:-1 tvg-id="Westerns4U.us@SD" group-title="Classic",Westerns 4U (1080p)
+http://181.224.255.210:8001/play/a0rq/index.m3u8

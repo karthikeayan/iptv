@@ -10,7 +10,61 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_all.m3u
 
 **3566** English channels across **28** categories.
 
-### By category
+### 1080p+ only
+
+Channels whose title advertises **1080p or higher** (2160p / 4K included). Streams with no resolution in the name are omitted.
+
+```
+https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
+```
+
+**1366** HD channels across **28** categories.
+
+#### 1080p+ by category
+
+<details>
+<summary>Expand</summary>
+
+<!-- prettier-ignore -->
+<table>
+  <thead>
+    <tr><th align="left">Category</th><th align="left">Channels</th><th align="left">URL</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>General</td><td align="right">177</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/general.m3u</code></td></tr>
+    <tr><td>News</td><td align="right">162</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/news.m3u</code></td></tr>
+    <tr><td>Series</td><td align="right">129</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/series.m3u</code></td></tr>
+    <tr><td>Sports</td><td align="right">127</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/sports.m3u</code></td></tr>
+    <tr><td>Music</td><td align="right">109</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/music.m3u</code></td></tr>
+    <tr><td>Undefined</td><td align="right">92</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/undefined.m3u</code></td></tr>
+    <tr><td>Entertainment</td><td align="right">81</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/entertainment.m3u</code></td></tr>
+    <tr><td>Religious</td><td align="right">80</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/religious.m3u</code></td></tr>
+    <tr><td>Documentary</td><td align="right">79</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/documentary.m3u</code></td></tr>
+    <tr><td>Movies</td><td align="right">58</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/movies.m3u</code></td></tr>
+    <tr><td>Kids</td><td align="right">52</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/kids.m3u</code></td></tr>
+    <tr><td>Outdoor</td><td align="right">49</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/outdoor.m3u</code></td></tr>
+    <tr><td>Lifestyle</td><td align="right">42</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/lifestyle.m3u</code></td></tr>
+    <tr><td>Education</td><td align="right">40</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/education.m3u</code></td></tr>
+    <tr><td>Business</td><td align="right">29</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/business.m3u</code></td></tr>
+    <tr><td>Culture</td><td align="right">23</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/culture.m3u</code></td></tr>
+    <tr><td>Legislative</td><td align="right">22</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/legislative.m3u</code></td></tr>
+    <tr><td>Comedy</td><td align="right">21</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/comedy.m3u</code></td></tr>
+    <tr><td>Animation</td><td align="right">18</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/animation.m3u</code></td></tr>
+    <tr><td>Cooking</td><td align="right">18</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/cooking.m3u</code></td></tr>
+    <tr><td>Weather</td><td align="right">15</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/weather.m3u</code></td></tr>
+    <tr><td>Travel</td><td align="right">13</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/travel.m3u</code></td></tr>
+    <tr><td>Relax</td><td align="right">12</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/relax.m3u</code></td></tr>
+    <tr><td>Shop</td><td align="right">12</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/shop.m3u</code></td></tr>
+    <tr><td>Auto</td><td align="right">11</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/auto.m3u</code></td></tr>
+    <tr><td>Classic</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/classic.m3u</code></td></tr>
+    <tr><td>Family</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/family.m3u</code></td></tr>
+    <tr><td>Science</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/science.m3u</code></td></tr>
+  </tbody>
+</table>
+
+</details>
+
+### By category (all resolutions)
 
 <details>
 <summary>Expand</summary>
@@ -265,6 +319,8 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_all.m3u
 
 ```
 https://raw.githubusercontent.com/karthikeayan/iptv/master/working_all.m3u
+https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
 https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/<category>.m3u
+https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/<category>.m3u
 https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/<FILENAME>.m3u
 ```

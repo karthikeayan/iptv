@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AmericasTestKitchen.us@SD" group-title="Cooking",America's Test Kitchen (1080p) [Geo-blocked]
+https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8
+#EXTINF:-1 tvg-id="AmericasTestKitchen.us@SD" group-title="Cooking",America's Test Kitchen (1080p) [Geo-blocked]
+https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericasTestKitchen.us@SD" group-title="Cooking",America's Test Kitchen (1080p) [Geo-blocked]
+https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AsianFoodNetwork.sg@Vietnam" group-title="Cooking",Asian Food Network Vietnam (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=215
+#EXTINF:-1 tvg-id="BBCFood.us@SD" group-title="Cooking",BBC Food (1080p)
+https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="bonappetit.us@SD" group-title="Cooking",bon appétit (1080p)
+https://bonappetit-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GustoTV.ca@SD" group-title="Cooking",Gusto (1080p)
+https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GustoTV.ca@SD" group-title="Cooking",Gusto TV (1080p)
+https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8
+#EXTINF:-1 tvg-id="GustoTV.ca@SD" group-title="Cooking",Gusto TV (1080p)
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotvnz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="GustoTV.ca@SD" group-title="Cooking",GustoTV (1080p)
+https://gusto-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Tastemade.us@US" group-title="Cooking",Tastemade (1080p)
+https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8
+#EXTINF:-1 tvg-id="Tastemade.us@UK" group-title="Cooking",Tastemade (1080p)
+https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Tastemade.us@US" group-title="Cooking",Tastemade (1080p)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/tastemade-tastemadevizio/playlist.m3u8
+#EXTINF:-1 tvg-id="Tastemade.us@US" group-title="Cooking",Tastemade (1080p) [Geo-blocked]
+https://amg00047-tastemade-amg00047c4-cineverse-us-1361.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadefreetv16-cineverseus/playlist.m3u8
+#EXTINF:-1 tvg-id="Tastemade.us@US" group-title="Cooking",Tastemade (1080p) [Geo-blocked]
+https://pb-rlo4if9lnjthw.akamaized.net/Tastemade.m3u8
+#EXTINF:-1 tvg-id="TastemadeTravel.us@SD" group-title="Cooking",Tastemade Travel (1080p)
+https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
+#EXTINF:-1 tvg-id="TastemadeTravel.us@SD" group-title="Cooking",Tastemade Travel (1080p) [Geo-blocked]
+https://amg00047-tastemade-amg00047c3-cineverse-us-1360.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadetravel-cineverseus/playlist.m3u8
+#EXTINF:-1 tvg-id="TastemadeTravel.us@SD" group-title="Cooking",Tastemade Travel (1080p) [Geo-blocked]
+https://tm-tmtar-xumo.amagi.tv/playlist.m3u8

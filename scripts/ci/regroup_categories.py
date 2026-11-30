@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild categories/, working_all.m3u, and playlist docs from streams/."""
+"""Rebuild categories/, working_all.m3u, 1080p+ playlists, and playlist docs from streams/."""
 from __future__ import annotations
 
 import argparse
@@ -16,6 +16,9 @@ RAW = "https://raw.githubusercontent.com/karthikeayan/iptv/master"
 API_CHANNELS = "https://iptv-org.github.io/api/channels.json"
 API_CATEGORIES = "https://iptv-org.github.io/api/categories.json"
 API_COUNTRIES = "https://iptv-org.github.io/api/countries.json"
+
+RES_IN_NAME = re.compile(r"\((\d{3,4})p\)", re.I)
+UHD_IN_NAME = re.compile(r"\b(4k|uhd|2160p?)\b", re.I)
 
 
 def load_maps():
@@ -43,6 +46,14 @@ def primary(names: list[str]) -> str:
     return (concrete or names or ["Undefined"])[0]
 
 
+def is_min_1080(name: str) -> bool:
+    """True when the display name advertises 1080p or higher."""
+    if UHD_IN_NAME.search(name or ""):
+        return True
+    m = RES_IN_NAME.search(name or "")
+    return bool(m and int(m.group(1)) >= 1080)
+
+
 def stream_label(stem: str, countries: dict) -> str:
     if "_" in stem:
         code, suffix = stem.split("_", 1)
@@ -55,21 +66,88 @@ def stream_label(stem: str, countries: dict) -> str:
     return f"{flag} {name} | {svc}".strip()
 
 
-def update_docs(root: Path, cat_counts: dict[str, int], stream_rows: list[tuple], total: int) -> None:
+def write_category_dir(categories_dir: Path, by_category: dict[str, list[dict]]) -> dict[str, int]:
+    if categories_dir.exists():
+        for old in categories_dir.glob("*.m3u"):
+            old.unlink()
+    categories_dir.mkdir(parents=True, exist_ok=True)
+    cat_counts: dict[str, int] = {}
+    for cname, blocks in by_category.items():
+        uniq, seen_u = [], set()
+        for b in blocks:
+            if not b["url"] or b["url"] in seen_u:
+                continue
+            seen_u.add(b["url"])
+            uniq.append(b)
+        if not uniq:
+            continue
+        uniq.sort(key=lambda x: x.get("name", "").lower())
+        fname = re.sub(r"[^a-z0-9]+", "", cname.lower()) or "undefined"
+        write_m3u(categories_dir / f"{fname}.m3u", uniq, group=cname)
+        cat_counts[cname] = len(uniq)
+    return cat_counts
+
+
+def category_table(cat_counts: dict[str, int], base: str) -> list[str]:
+    lines = [
+        "<details>",
+        "<summary>Expand</summary>",
+        "",
+        "<!-- prettier-ignore -->",
+        "<table>",
+        "  <thead>",
+        '    <tr><th align="left">Category</th><th align="left">Channels</th><th align="left">URL</th></tr>',
+        "  </thead>",
+        "  <tbody>",
+    ]
+    for name, n in sorted(cat_counts.items(), key=lambda x: (-x[1], x[0])):
+        fname = re.sub(r"[^a-z0-9]+", "", name.lower()) or "undefined"
+        url = f"{RAW}/{base}/{fname}.m3u"
+        lines.append(
+            f'    <tr><td>{name}</td><td align="right">{n}</td><td nowrap><code>{url}</code></td></tr>'
+        )
+    lines += ["  </tbody>", "</table>", "", "</details>", ""]
+    return lines
+
+
+def update_docs(
+    root: Path,
+    cat_counts: dict[str, int],
+    hd_cat_counts: dict[str, int],
+    stream_rows: list[tuple],
+    total: int,
+    hd_total: int,
+) -> None:
     readme = root / "README.md"
     if readme.is_file():
         text = readme.read_text(encoding="utf-8")
+        # Keep main playlist as working_all; mention HD below if section exists
         text = re.sub(
-            r"https://raw\.githubusercontent\.com/karthikeayan/iptv/master/\S+",
+            r"https://raw\.githubusercontent\.com/karthikeayan/iptv/master/working_all\.m3u",
             f"{RAW}/working_all.m3u",
             text,
             count=1,
         )
-        # Ensure playlists section points at working_all
         if f"{RAW}/working_all.m3u" not in text:
             text = text.replace(
                 "https://iptv-org.github.io/iptv/index.m3u",
                 f"{RAW}/working_all.m3u",
+            )
+        hd_blurb = (
+            "\n1080p+ only (same channels, HD-labeled):\n\n"
+            f"```\n{RAW}/working_1080.m3u\n```\n"
+        )
+        if "working_1080.m3u" not in text:
+            text = text.replace(
+                "Links to other playlists can be found in the [PLAYLISTS.md](PLAYLISTS.md) file.",
+                hd_blurb
+                + "\nLinks to other playlists can be found in the [PLAYLISTS.md](PLAYLISTS.md) file.",
+            )
+        else:
+            text = re.sub(
+                r"https://raw\.githubusercontent\.com/karthikeayan/iptv/master/working_1080\.m3u",
+                f"{RAW}/working_1080.m3u",
+                text,
             )
         readme.write_text(text, encoding="utf-8")
 
@@ -86,30 +164,27 @@ def update_docs(root: Path, cat_counts: dict[str, int], stream_rows: list[tuple]
         "",
         f"**{total}** English channels across **{len(cat_counts)}** categories.",
         "",
-        "### By category",
+        "### 1080p+ only",
         "",
-        "<details>",
-        "<summary>Expand</summary>",
+        "Channels whose title advertises **1080p or higher** (2160p / 4K included). "
+        "Streams with no resolution in the name are omitted.",
         "",
-        "<!-- prettier-ignore -->",
-        "<table>",
-        '  <thead>',
-        '    <tr><th align="left">Category</th><th align="left">Channels</th><th align="left">URL</th></tr>',
-        "  </thead>",
-        "  <tbody>",
+        "```",
+        f"{RAW}/working_1080.m3u",
+        "```",
+        "",
+        f"**{hd_total}** HD channels across **{len(hd_cat_counts)}** categories.",
+        "",
+        "#### 1080p+ by category",
+        "",
     ]
-    for name, n in sorted(cat_counts.items(), key=lambda x: (-x[1], x[0])):
-        fname = re.sub(r"[^a-z0-9]+", "", name.lower()) or "undefined"
-        url = f"{RAW}/categories/{fname}.m3u"
-        lines.append(
-            f'    <tr><td>{name}</td><td align="right">{n}</td><td nowrap><code>{url}</code></td></tr>'
-        )
+    lines += category_table(hd_cat_counts, "categories_1080")
     lines += [
-        "  </tbody>",
-        "</table>",
+        "### By category (all resolutions)",
         "",
-        "</details>",
-        "",
+    ]
+    lines += category_table(cat_counts, "categories")
+    lines += [
         "### By country / source (English only)",
         "",
         "<details>",
@@ -117,7 +192,7 @@ def update_docs(root: Path, cat_counts: dict[str, int], stream_rows: list[tuple]
         "",
         "<!-- prettier-ignore -->",
         "<table>",
-        '  <thead>',
+        "  <thead>",
         '    <tr><th align="left">Playlist</th><th align="left">Channels</th><th align="left">URL</th></tr>',
         "  </thead>",
         "  <tbody>",
@@ -137,7 +212,9 @@ def update_docs(root: Path, cat_counts: dict[str, int], stream_rows: list[tuple]
         "",
         "```",
         f"{RAW}/working_all.m3u",
+        f"{RAW}/working_1080.m3u",
         f"{RAW}/categories/<category>.m3u",
+        f"{RAW}/categories_1080/<category>.m3u",
         f"{RAW}/streams/<FILENAME>.m3u",
         "```",
         "",
@@ -155,7 +232,9 @@ def update_docs(root: Path, cat_counts: dict[str, int], stream_rows: list[tuple]
                     "",
                     "```",
                     f"{RAW}/working_all.m3u",
+                    f"{RAW}/working_1080.m3u",
                     f"{RAW}/categories/<category>.m3u",
+                    f"{RAW}/categories_1080/<category>.m3u",
                     f"{RAW}/streams/<FILENAME>.m3u",
                     "```",
                     "",
@@ -170,6 +249,7 @@ def main() -> None:
     ap.add_argument("--root", default=".")
     ap.add_argument("--streams-dir", default="streams")
     ap.add_argument("--categories-dir", default="categories")
+    ap.add_argument("--categories-1080-dir", default="categories_1080")
     args = ap.parse_args()
 
     root = Path(args.root)
@@ -179,6 +259,11 @@ def main() -> None:
         if not Path(args.categories_dir).is_absolute()
         else Path(args.categories_dir)
     )
+    categories_1080_dir = (
+        root / args.categories_1080_dir
+        if not Path(args.categories_1080_dir).is_absolute()
+        else Path(args.categories_1080_dir)
+    )
     if not streams_dir.is_dir():
         sys.exit(f"streams dir not found: {streams_dir}")
 
@@ -186,9 +271,12 @@ def main() -> None:
     channels, categories, countries = load_maps()
 
     by_category: dict[str, list[dict]] = defaultdict(list)
+    by_category_hd: dict[str, list[dict]] = defaultdict(list)
     kept_by_file: dict[str, list[dict]] = {}
     all_kept: list[dict] = []
+    hd_kept: list[dict] = []
     seen: set[str] = set()
+    seen_hd: set[str] = set()
 
     for path in sorted(streams_dir.glob("*.m3u")):
         blocks = []
@@ -196,37 +284,34 @@ def main() -> None:
             cats = cats_for(b["tvg_id"], channels, categories)
             b["categories"] = cats
             b["group"] = primary(cats)
+            b["is_1080"] = is_min_1080(b.get("name") or "")
             blocks.append(b)
             for cname in cats:
                 by_category[cname].append(b)
+                if b["is_1080"]:
+                    by_category_hd[cname].append(b)
             if b["url"] and b["url"] not in seen:
                 seen.add(b["url"])
                 all_kept.append(b)
+            if b["is_1080"] and b["url"] and b["url"] not in seen_hd:
+                seen_hd.add(b["url"])
+                hd_kept.append(b)
         blocks.sort(key=lambda x: (x.get("group", ""), x.get("name", "").lower()))
         write_m3u(path, blocks)
         kept_by_file[path.name] = blocks
 
-    if categories_dir.exists():
-        for old in categories_dir.glob("*.m3u"):
-            old.unlink()
-    categories_dir.mkdir(parents=True, exist_ok=True)
+    cat_counts = write_category_dir(categories_dir, by_category)
+    for cname, n in sorted(cat_counts.items(), key=lambda x: -x[1]):
+        print(f"  category {cname}: {n}")
 
-    cat_counts = {}
-    for cname, blocks in by_category.items():
-        uniq, seen_u = [], set()
-        for b in blocks:
-            if not b["url"] or b["url"] in seen_u:
-                continue
-            seen_u.add(b["url"])
-            uniq.append(b)
-        uniq.sort(key=lambda x: x.get("name", "").lower())
-        fname = re.sub(r"[^a-z0-9]+", "", cname.lower()) or "undefined"
-        write_m3u(categories_dir / f"{fname}.m3u", uniq, group=cname)
-        cat_counts[cname] = len(uniq)
-        print(f"  category {cname}: {len(uniq)}")
+    hd_cat_counts = write_category_dir(categories_1080_dir, by_category_hd)
+    for cname, n in sorted(hd_cat_counts.items(), key=lambda x: -x[1]):
+        print(f"  hd category {cname}: {n}")
 
     all_kept.sort(key=lambda x: (x.get("group", ""), x.get("name", "").lower()))
+    hd_kept.sort(key=lambda x: (x.get("group", ""), x.get("name", "").lower()))
     write_m3u(root / "working_all.m3u", all_kept)
+    write_m3u(root / "working_1080.m3u", hd_kept)
 
     stream_rows = []
     for name, blocks in sorted(kept_by_file.items()):
@@ -235,8 +320,11 @@ def main() -> None:
         stem = name[:-4] if name.endswith(".m3u") else name
         stream_rows.append((stream_label(stem, countries), len(blocks), name))
     stream_rows.sort(key=lambda r: r[0].lower())
-    update_docs(root, cat_counts, stream_rows, len(all_kept))
-    print(f"Regroup done. working_all={len(all_kept)} categories={len(cat_counts)}")
+    update_docs(root, cat_counts, hd_cat_counts, stream_rows, len(all_kept), len(hd_kept))
+    print(
+        f"Regroup done. working_all={len(all_kept)} working_1080={len(hd_kept)} "
+        f"categories={len(cat_counts)} categories_1080={len(hd_cat_counts)}"
+    )
 
 
 if __name__ == "__main__":

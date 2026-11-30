@@ -124,6 +124,8 @@ def main() -> None:
             str(streams_dir),
             "--categories-dir",
             str(root / "categories"),
+            "--categories-1080-dir",
+            str(root / "categories_1080"),
         ],
         cwd=ci,
     )

@@ -30,6 +30,13 @@ The main playlist containing all channels available in the repository can be fou
 https://raw.githubusercontent.com/karthikeayan/iptv/master/working_all.m3u
 ```
 
+
+1080p+ only (same channels, HD-labeled):
+
+```
+https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
+```
+
 Links to other playlists can be found in the [PLAYLISTS.md](PLAYLISTS.md) file.
 
 ## EPG
