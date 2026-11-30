@@ -129,6 +129,8 @@ http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional" group-title="Animation",Tooncast (480p)
 http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
+#EXTINF:-1 tvg-id="Tooncast.us@Panregional" group-title="Animation",Tooncast (720p)
+https://streaming.onnethn.com/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="YuGiOh.us@SD" group-title="Animation",Yu Gi Oh (1080p)
 https://dwgcgcahlni2h.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="YuGiOh.us@SD" group-title="Animation",Yu-Gi-Oh

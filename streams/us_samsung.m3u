@@ -57,6 +57,8 @@ https://pb-ippotemhtglhp.akamaized.net/playlist.m3u8
 https://pb-2rv53xe17yzvq.akamaized.net/Court_TV_US.m3u8
 #EXTINF:-1 tvg-id="DangerTV.us@SD" group-title="Documentary",DangerTV (720p)
 https://dk0n7jh428tzj.cloudfront.net/v1/dangertv/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="Dateline247.us@SD" group-title="Documentary",Dateline 24/7 (1080p) [Geo-blocked]
+https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="DocumentaryPlus.us@US" group-title="Documentary",Documentary+ (1080p)
 https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="LovePets.ca@US" group-title="Documentary",Love Pets (1080p)
@@ -193,6 +195,8 @@ https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
 https://pb-7dne0wn288z2f.akamaized.net/The_First.m3u8
 #EXTINF:-1 tvg-id="TheYoungTurks.us@SD" group-title="News",The Young Turks (TYT) (720p)
 https://tyt-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TODAYAllDay.us@SD" group-title="News",TODAY All Day (1080p)
+https://d37kx062o4ii0p.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="USATODAY.us@SD" group-title="News",USA Today (1080p) [Geo-blocked]
 https://usatodaynews-samsungus-tsv2-ghkcu.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@4K" group-title="Outdoor",Love Nature 4K (2160p) [Geo-blocked]
