@@ -86,6 +86,8 @@ http://186.148.196.82:8001/play/a0a4
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" group-title="Movies",CinemaWorld Vietnam (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.44:8244
+#EXTINF:-1 tvg-id="CinemaxAsia.sg@SD" group-title="Movies",Cinemax Asia (720p) [Geo-blocked]
+https://tinyurl.com/44efw2rx
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@Vietnam" group-title="Movies",Cinemax Asia Vietnam (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 #EXTINF:-1 tvg-id="CinemaxClassics.us@East" group-title="Movies",Cinemax Classics (1080p)
@@ -179,10 +181,14 @@ http://41.205.93.154/HALLMARK/index.m3u8
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 #EXTINF:-1 tvg-id="HBOAsia.sg@SD" group-title="Movies",HBO Asia SD (576p)
 http://103.148.210.190:8000/play/a0s8/index.m3u8
+#EXTINF:-1 tvg-id="HBOAsia.sg@SD" group-title="Movies",HBO Asia SD (720p) [Geo-blocked]
+https://tinyurl.com/yn3d3rmd
 #EXTINF:-1 tvg-id="HerSphere.us@SD" group-title="Movies",HerSphere (1080p) [Geo-blocked]
 https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="IFC.us@East" group-title="Movies",IFC (1080p)
 http://23.237.104.106:8080/USA_IFC/index.m3u8
+#EXTINF:-1 tvg-id="iFilmEnglish.ir@SD" group-title="Movies",iFilm English
+https://live.presstv.co.uk/hls/ifilmen.m3u8
 #EXTINF:-1 tvg-id="IndywoodTV.in@SD" group-title="Movies",Indywood TV (720p)
 https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 #EXTINF:-1 tvg-id="KCM.sg@India" group-title="Movies",KCM (1080p) [Geo-blocked]

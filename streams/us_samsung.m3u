@@ -123,6 +123,8 @@ https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 https://dil9xdvretp0f.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="KartoonChannel.us@SD" group-title="Kids",Kartoon Channel! (720p)
 https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8
+#EXTINF:-1 tvg-id="KidoodleTV.ca@SD" group-title="Kids",Kidoodle.TV (1080p)
+https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MoonbugKids.uk@SD" group-title="Kids",Moonbug (1080p)
 https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
 #EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" group-title="Kids",Ninja Kidz (720p)
@@ -175,6 +177,26 @@ https://pb-wmei1j77c66s0.akamaized.net/MovieSphere.m3u8
 https://mytimeuk-rakuten-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="Movies",OuterSphere (1080p)
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
+#EXTINF:-1 tvg-id="Vevo70s.us@SD" group-title="Music",Vevo '70s (1080p)
+https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
+#EXTINF:-1 tvg-id="Vevo80s.us@SD" group-title="Music",Vevo '80s (1080p)
+https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8
+#EXTINF:-1 tvg-id="Vevo90s.us@SD" group-title="Music",Vevo '90s (1080p)
+https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
+#EXTINF:-1 tvg-id="Vevo2K.us@SD" group-title="Music",Vevo 2K (1080p)
+https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8
+#EXTINF:-1 tvg-id="VevoCountry.us@SD" group-title="Music",Vevo Country (1080p) [Geo-blocked]
+https://pb-xrdbj9zdgm6ez.akamaized.net/Vevo_Country.m3u8
+#EXTINF:-1 tvg-id="VevoHipHop.us@SD" group-title="Music",Vevo Hip Hop (1080p)
+https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8
+#EXTINF:-1 tvg-id="VevoLatino.us@SD" group-title="Music",Vevo Latino (1080p)
+https://d1vgg34wqvwdqj.cloudfront.net/Vevo_Latino.m3u8
+#EXTINF:-1 tvg-id="VevoPop.us@SD" group-title="Music",Vevo Pop (1080p)
+https://d2n5ee9u100agb.cloudfront.net/Vevo_Pop.m3u8
+#EXTINF:-1 tvg-id="VevoRB.us@SD" group-title="Music",Vevo R&B (1080p)
+https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
+#EXTINF:-1 tvg-id="VevoRetroRock.us@SD" group-title="Music",Vevo Retro Rock (1080p)
+https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive.us@SD" group-title="News",ABC News Live (1080p) [Geo-blocked]
 https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk@Europe" group-title="News",BBC News (1080p) [Geo-blocked]

@@ -3,3 +3,5 @@
 https://986a99ca.wurl.com/v1/hsn_samsung/vizio_us/latest/main/hls/playlist.m3u8?ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzA3NDI3NTc1MX0
 #EXTINF:-1 tvg-logo="https://images.vizio.com/v4/btv/1/1646512445/1/267/150/0.jpg" group-title="Vizio WatchFree | SHOPPING",QVC
 https://653db23c.wurl.com/v1/qvc_samsung/vizio_us/latest/main/hls/playlist.m3u8?ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzA3NDI3NTc1M30
+#EXTINF:-1 tvg-logo="https://images.vizio.com/v4/btv/1/1657670737/1/267/150/0.jpg" group-title="Vizio WatchFree | SHOPPING",ShopTV
+https://vizio.b-cdn.net/vizio-abr/index.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIzMzEiLCJ3ZnBjaWQiOjQwODAxMjEwMDF9

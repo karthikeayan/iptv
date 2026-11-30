@@ -1,3 +1,5 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="LuxembourgGlobalRadioTV.lu@HD" group-title="Lifestyle",Luxembourg Global Radio TV (1080p)
+https://stream.globalradio.lu/lgr/index.m3u8
 #EXTINF:-1 tvg-id="TodayRadio.lu@SD" group-title="Music",RTL Today Radio (720p)
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8

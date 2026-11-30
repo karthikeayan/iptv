@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TalentTV.lk@HD" group-title="Sports",Talent TV (480p)
 https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
+#EXTINF:-1 tvg-id="TalentTV.lk@HD" group-title="Sports",Talent TV (720p)
+http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8

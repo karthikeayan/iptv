@@ -7,6 +7,8 @@ https://30a-tv.com/feeds/xodglobal/30atv.m3u8
 https://www.30a-tv.com/InvPit.m3u8
 #EXTINF:-1 tvg-id="30ARidiculousTV.us@SD" group-title="Comedy",30A Ridiculous TV (720p)
 https://30a-tv.com/feeds/720p/63.m3u8
+#EXTINF:-1 tvg-id="30ALoomeredTV.us@SD" group-title="Documentary",30A Loomered TV
+https://30a-tv.com/loomer.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us@SD" group-title="Entertainment",30A Georgia Hollywood Review TV (720p)
 https://30a-tv.com/gh.m3u8
 #EXTINF:-1 tvg-id="30ASidewalks.us@SD" group-title="Entertainment",30A Sidewalks (720p)
@@ -21,6 +23,8 @@ https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 https://30a-tv.com/music.m3u8
 #EXTINF:-1 tvg-id="30AMusic.us@SD" group-title="Music",30A Music Channel (720p)
 https://30a-tv.com/feeds/ceftech/30atvmusic.m3u8
+#EXTINF:-1 tvg-id="30ALionelNation.us@SD" group-title="News",30A Lionel Nation TV
+https://30a-tv.com/ln.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us@SD" group-title="Outdoor",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30ATheBeachShow.us@SD" group-title="Shop",30A The Beach Show (720p)

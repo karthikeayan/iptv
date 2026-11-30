@@ -147,6 +147,22 @@ https://filmzie-filmzie-3-us.tcl.wurl.tv/playlist.m3u8
 https://amg00450-amg00450c2-tcl-us-3993.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Freemovies Plus -TCL (Geo)
 https://amg02042-ottstudio-amg02042c15-tcl-us-949.playouts.now.amagi.tv/playlist/amg02042-ottstudiofast-freemoviespluslite-tclus/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",FreeTV Banda -TCL (Geo) 
+https://amg01024-amg01024c24-tcl-us-4431.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",FreeTV Drama -TCL (Geo) 
+https://amg01024-amg01024c16-tcl-us-4432.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",FreeTV Estelar -TCL (Geo) 
+https://amg01024-amg01024c20-tcl-us-4525.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",FreeTV Familia -TCL (Geo)
+https://amg01024-amg01024c26-tcl-us-4438.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",FreeTV Hits -TCL (Geo) 
+https://amg01024-amg01024c25-tcl-us-4435.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",FreeTV Live -TCL (Geo) 
+https://amg01024-amg01024c17-tcl-us-4518.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",FreeTV Saber Mas -TCL (Geo) 
+https://amg01024-amg01024c23-tcl-us-4517.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",FreeTV Sureno -TCL (Geo)
+https://amg01024-amg01024c21-tcl-us-4434.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Frequence Novelas -TCL (Geo)
 https://amg00711-zylo-amg00711c4-tcl-us-4217.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-tclus/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Fuel TV -TCL
@@ -335,6 +351,8 @@ https://amg00500-amg00500c7-tcl-us-3617.playouts.now.amagi.tv/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00520-tcl-naruto-tcl/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",National Lampoon -TCL
 https://linear-758.frequency.stream/dist/tcltv/758/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",Nature moments by Love Nature -TCL (Geo)
+https://amg01576-amg01576c2-tcl-us-4894.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Nature Time Spanish -TCL (Geo)
 https://amg01515-amg01515c31-tcl-us-5836.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Natureleza Salvaje -TCL (Geo)
@@ -549,6 +567,12 @@ https://videoelephantlimited-travelescapes-1-us.tcltvplus.wurl.tv/playlist.m3u8
 https://videoelephantlimited-travelescapes-1-ca.tcltvplus.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Travel XP .BR -TCL
 https://mediaworldwidelimited-travelxp-6-br.tcl.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",Travel XP .CA -TCL
+https://travelxp-travelxp-1-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",Travel XP .DE -TCL
+https://travelxp-travelxp-2-de.tcl.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",Travel XP .US -TCL
+https://travelxp-travelxp-1-us.tcl.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Tru Blu -TCL
 https://trublufactual-trublu-1-us.tcltvplus.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",True Crime Now C9 not fully identified -TCL (Geo)
@@ -609,8 +633,44 @@ https://amg00627-banijay-amg00627c7-tcl-us-4127.playouts.now.amagi.tv/playlist/a
 https://faststudios-womensnetwork-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Wonder -TCL
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wonder-tcl/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE 60's and 70's Groove -TCL (Geo)
+https://amg01243-xite-amg01243c16-tcl-us-6476.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE 80s Flashback -TCL (Geo)
+https://amg01243-xite-amg01243c2-tcl-us-6487.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE 90s Throwback -TCL (Geo)
+https://amg01243-xite-amg01243c3-tcl-us-6486.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Celebrates -TCL (Geo)
+https://amg01243-xite-amg01243c1-tcl-us-6480.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Christian Hits -TCL (Geo)
+https://amg01243-xite-amg01243c25-tcl-us-6509.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Classic Country -TCL (Geo)
+https://amg01243-xite-amg01243c5-tcl-us-6488.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Country Today -TCL (Geo)
+https://amg01243-xite-amg01243c4-tcl-us-6489.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Hip-Hop Evolution -TCL (Geo)
+https://amg01243-xite-amg01243c7-tcl-us-6479.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Hits c10 -TCL (Geo)
+https://amg01243-xite-amg01243c10-tcl-us-6490.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Hits c22 -TCL (Geo)
+https://amg01243-xite-amg01243c22-tcl-us-6474.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Hits c23 -TCL (Geo)
+https://amg01243-xite-amg01243c23-tcl-us-6475.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Just Chill -TCL (Geo)
+https://amg01243-xite-amg01243c9-tcl-us-6482.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Nuevo Latino -TCL (Geo)
+https://amg01243-xite-amg01243c12-tcl-us-6481.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE R&B Classic Jams -TCL (Geo)
+https://amg01243-xite-amg01243c6-tcl-us-6484.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE R&B Feels -TCL (Geo)
+https://amg01243-xite-amg01243c13-tcl-us-6478.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Rap Game -TCL (Geo)
+https://amg01243-xite-amg01243c8-tcl-us-6477.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Reggae Vibes -TCL (Geo)
+https://amg01243-xite-amg01243c26-tcl-us-6510.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",XITE Rock X Metal -TCL (Geo)
 https://amg01243-xite-amg01243c21-tcl-us-6483.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TCL Channel",XITE Siempre Latino -TCL (Geo)
+https://amg01243-xite-amg01243c14-tcl-us-6485.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Xploration Station -TCL
 https://srpdigital-xplorationstation-1-us.tcl.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="TCL Channel",Xploration Station .AU -TCL
