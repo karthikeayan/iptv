@@ -10,6 +10,8 @@ from __future__ import annotations
 import argparse
 import re
 import sys
+import unicodedata
+from functools import lru_cache
 from pathlib import Path
 
 import requests
@@ -18,6 +20,57 @@ import yaml
 from m3u_utils import parse_blocks_from_file, set_group_title, write_m3u
 
 UA = "Mozilla/5.0 (compatible; iptv-fork-ci/1.0)"
+API_COUNTRIES = "https://iptv-org.github.io/api/countries.json"
+
+# Upstream _all playlists often use country names as group-title — not useful genres.
+_USELESS_GROUPS = {
+    "",
+    "undefined",
+    "uncategorized",
+    "other",
+    "misc",
+    "miscellaneous",
+    "various",
+    "all",
+}
+
+# English / alternate spellings when iptv-org uses a different official name
+_COUNTRY_ALIASES = {
+    "usa",
+    "u.s.",
+    "u.s.a.",
+    "u.s.a",
+    "united states of america",
+    "uk",
+    "u.k.",
+    "u.k",
+    "great britain",
+    "britain",
+    "england",
+    "holland",
+    "korea",
+    "republic of korea",
+    "russia",
+    "viet nam",
+    "turkey",  # API: Turkiye
+    "türkiye",
+    "czechia",
+    "ivory coast",
+    "swaziland",
+    "east timor",
+    "bosnia",
+    "macedonia",
+    "vatican",
+    "laos",
+    "syria",
+    "brunei",
+    "bolivia",
+    "venezuela",
+    "iran",
+    "moldova",
+    "tanzania",
+    "vietnam",
+}
 
 
 def load_sources(path: Path) -> list[dict]:
@@ -28,9 +81,107 @@ def load_sources(path: Path) -> list[dict]:
     return sources
 
 
+def _fold(text: str) -> str:
+    """Lowercase ASCII fold for fuzzy country / brand compares."""
+    norm = unicodedata.normalize("NFKD", text or "")
+    return "".join(ch for ch in norm if not unicodedata.combining(ch)).lower().strip()
+
+
+def _alnum(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", _fold(text))
+
+
+@lru_cache(maxsize=1)
+def country_labels() -> set[str]:
+    labels = {_fold(x) for x in _COUNTRY_ALIASES}
+    try:
+        rows = requests.get(API_COUNTRIES, timeout=60, headers={"User-Agent": UA}).json()
+        for c in rows:
+            name = _fold(c.get("name") or "")
+            code = _fold(c.get("code") or "")
+            if name:
+                labels.add(name)
+            if code:
+                labels.add(code)
+    except Exception as e:  # noqa: BLE001
+        print(f"  !! country list fetch failed ({e}); using aliases only")
+    return labels
+
+
 def extract_group(extinf: str) -> str:
     m = re.search(r'group-title="([^"]*)"', extinf or "")
     return (m.group(1).strip() if m else "") or ""
+
+
+def _strip_source_brand(source_name: str, group: str) -> str:
+    """Turn 'XUMO🇺🇸: Local News' / stylized 'LᴏᴄᴀʟNᴏᴡ: …' into a cleaner genre label."""
+    s = group.strip()
+    s = re.sub(r"[\U0001F1E0-\U0001F1FF]+", "", s).strip()
+    sn = source_name.strip()
+    s = re.sub(rf"^{re.escape(sn)}\s*[:|\-–]?\s*", "", s, flags=re.I).strip(" :|-–")
+    m = re.match(r"^([^:|\-–]+)[:|\-–]\s*(.+)$", s)
+    if m and _alnum(m.group(1)) == _alnum(sn):
+        return m.group(2).strip()
+    if _alnum(s) == _alnum(sn):
+        return ""
+    return s or group.strip()
+
+
+_BRAND_FILLERS = {
+    "tv",
+    "plus",
+    "fast",
+    "free",
+    "app",
+    "channel",
+    "channels",
+    "media",
+    "network",
+}
+
+
+def is_redundant_brand(source_name: str, group: str) -> bool:
+    """True when upstream group is just the source brand (e.g. VIDAA, Fast Tubi)."""
+    sn = _alnum(source_name)
+    ex = _alnum(group)
+    if not sn or not ex:
+        return False
+    if ex == sn or ex in sn:
+        return True
+    if sn in ex:
+        extra = ex.replace(sn, "", 1)
+        return extra in _BRAND_FILLERS
+    return False
+
+
+def is_country_or_useless(group: str, source_name: str) -> bool:
+    g = (group or "").strip()
+    if not g:
+        return True
+    low = _fold(g)
+    if low in _USELESS_GROUPS or low == _fold(source_name):
+        return True
+    if is_redundant_brand(source_name, g):
+        return True
+    labels = country_labels()
+    if low in labels:
+        return True
+    # "VOD Italy", "News US", etc. — still country-bucketed upstream
+    tokens = [t for t in re.split(r"[\s/_|,+\-]+", low) if t]
+    if tokens and tokens[-1] in labels and len(tokens) <= 3:
+        return True
+    return False
+
+
+def choose_group(source_name: str, existing: str) -> str:
+    """Source alone, or Source | Genre when upstream group is a real category."""
+    cleaned = _strip_source_brand(source_name, existing or "")
+    if is_country_or_useless(cleaned, source_name) or is_country_or_useless(existing, source_name):
+        return source_name
+    genre = cleaned.strip() or (existing or "").strip()
+    if not genre or _fold(genre) == _fold(source_name):
+        return source_name
+    return f"{source_name} | {genre}"
 
 
 def normalize_blocks(raw_path: Path, source_name: str) -> list[dict]:
@@ -48,11 +199,7 @@ def normalize_blocks(raw_path: Path, source_name: str) -> list[dict]:
         if not headers:
             continue
         existing = extract_group(headers[0])
-        # Prefer source as primary group; keep original genre as "Source | Genre" when useful
-        if existing and existing.lower() not in {source_name.lower(), "undefined", ""}:
-            group = f"{source_name} | {existing}"
-        else:
-            group = source_name
+        group = choose_group(source_name, existing)
         headers[0] = set_group_title(headers[0], group)
         b["headers"] = headers
         b["group"] = group

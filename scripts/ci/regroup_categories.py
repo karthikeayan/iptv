@@ -10,6 +10,7 @@ from pathlib import Path
 
 import requests
 
+from ingest_external import choose_group, load_sources
 from m3u_utils import parse_blocks_from_file, write_m3u
 
 RAW = "https://raw.githubusercontent.com/karthikeayan/iptv/master"
@@ -270,6 +271,19 @@ def main() -> None:
     print("Loading category/country maps…")
     channels, categories, countries = load_maps()
 
+    # Map ext_<id>.m3u → source display name (for collapsing country buckets)
+    ext_source_names: dict[str, str] = {}
+    sources_yml = Path(__file__).resolve().parent / "external_sources.yml"
+    if sources_yml.is_file():
+        try:
+            for src in load_sources(sources_yml):
+                sid = re.sub(r"[^a-z0-9_]+", "", (src.get("id") or "").lower())
+                name = (src.get("name") or sid or "External").strip()
+                if sid:
+                    ext_source_names[f"ext_{sid}.m3u"] = name
+        except Exception as e:  # noqa: BLE001
+            print(f"  !! external_sources.yml: {e}")
+
     by_category: dict[str, list[dict]] = defaultdict(list)
     by_category_hd: dict[str, list[dict]] = defaultdict(list)
     kept_by_file: dict[str, list[dict]] = {}
@@ -282,11 +296,22 @@ def main() -> None:
         blocks = []
         for b in parse_blocks_from_file(path):
             cats = cats_for(b["tvg_id"], channels, categories)
-            # External FAST playlists often lack iptv-org IDs — keep their group-title
-            if path.name.startswith("ext_") or cats == ["Undefined"]:
-                existing = (b.get("group_title") or "").strip()
-                if existing:
-                    cats = [existing]
+            existing = (b.get("group_title") or "").strip()
+            # External FAST: keep Source | Genre; never keep Source | Country
+            if path.name.startswith("ext_"):
+                source_name = ext_source_names.get(path.name) or path.stem
+                # group may already be "Source | …" from ingest — peel suffix
+                suffix = existing
+                if " | " in existing:
+                    head, tail = existing.split(" | ", 1)
+                    if head.strip().lower() == source_name.lower():
+                        suffix = tail.strip()
+                    else:
+                        # unexpected shape — treat whole string as upstream group
+                        suffix = existing
+                cats = [choose_group(source_name, suffix)]
+            elif cats == ["Undefined"] and existing:
+                cats = [existing]
             b["categories"] = cats
             b["group"] = primary(cats)
             b["is_1080"] = is_min_1080(b.get("name") or "")
