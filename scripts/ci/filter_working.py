@@ -64,7 +64,42 @@ def _get(url, headers, timeout, deadline, max_bytes):
         resp.close()
 
 
+def check_lite(url: str, headers_lines: list[str], timeout: float) -> tuple[bool, str]:
+    """Fast probe: one request, accept live playlist / media response."""
+    headers = entry_header_opts(headers_lines)
+    try:
+        resp = requests.get(
+            url,
+            headers=headers,
+            timeout=(timeout, timeout),
+            stream=True,
+            allow_redirects=True,
+        )
+        try:
+            if resp.status_code not in (200, 206):
+                return False, f"HTTP {resp.status_code}"
+            body = b""
+            for chunk in resp.iter_content(chunk_size=4096):
+                if chunk:
+                    body += chunk
+                if len(body) >= 2048:
+                    break
+        finally:
+            resp.close()
+        if body.lstrip().startswith(b"#EXTM3U") or b"<MPD" in body[:512]:
+            return True, "ok (lite)"
+        ctype = resp.headers.get("Content-Type", "").lower()
+        if body and ("video" in ctype or "mpegurl" in ctype or "octet-stream" in ctype):
+            return True, "ok (lite media)"
+        return False, "not a playlist"
+    except requests.RequestException as e:
+        return False, type(e).__name__
+    except Exception as e:  # noqa: BLE001
+        return False, str(e)[:60]
+
+
 def check(url: str, headers_lines: list[str], timeout: float) -> tuple[bool, str]:
+    """Deep probe: playlist → variant → segment (slower, stricter)."""
     headers = entry_header_opts(headers_lines)
     deadline = time.time() + max(timeout * 3, 15)
     try:
@@ -129,7 +164,13 @@ def main() -> None:
     ap.add_argument("--full-retest", action="store_true", help="Ignore known URLs; test all")
     ap.add_argument("--workers", type=int, default=60)
     ap.add_argument("--timeout", type=float, default=8)
+    ap.add_argument(
+        "--lite",
+        action="store_true",
+        help="Fast single-request probe (much quicker for large external lists)",
+    )
     ap.add_argument("--failed-tsv", default="failed.tsv")
+    ap.add_argument("--progress-every", type=int, default=100)
     args = ap.parse_args()
 
     streams_dir = Path(args.streams_dir)
@@ -137,6 +178,7 @@ def main() -> None:
         sys.exit(f"streams dir not found: {streams_dir}")
 
     known = set() if args.full_retest else load_known(Path(args.known_urls_file) if args.known_urls_file else None)
+    probe = check_lite if args.lite else check
 
     # Collect entries
     by_file: dict[str, list[dict]] = {}
@@ -156,7 +198,8 @@ def main() -> None:
 
     print(
         f"Working filter: files={len(by_file)} entries={sum(len(v) for v in by_file.values())} "
-        f"known_reuse={reused} to_test={len(to_test)} full_retest={args.full_retest}"
+        f"known_reuse={reused} to_test={len(to_test)} full_retest={args.full_retest} "
+        f"mode={'lite' if args.lite else 'deep'} workers={args.workers} timeout={args.timeout}"
     )
 
     results: dict[str, tuple[bool, str]] = {}
@@ -167,10 +210,11 @@ def main() -> None:
     if to_test:
         lock = threading.Lock()
         done = [0]
+        t0 = time.time()
 
         def work(url: str):
             b = to_test[url]
-            return url, check(url, b.get("headers") or [], args.timeout)
+            return url, probe(url, b.get("headers") or [], args.timeout)
 
         with ThreadPoolExecutor(max_workers=args.workers) as ex:
             futs = [ex.submit(work, u) for u in to_test]
@@ -179,10 +223,13 @@ def main() -> None:
                 with lock:
                     results[url] = (ok, why)
                     done[0] += 1
-                    if done[0] % 25 == 0 or done[0] == len(to_test):
+                    every = max(1, args.progress_every)
+                    if done[0] % every == 0 or done[0] == len(to_test):
                         good = sum(1 for u in to_test if results.get(u, (False,))[0])
+                        rate = done[0] / max(time.time() - t0, 0.1)
                         print(
-                            f"  checked {done[0]}/{len(to_test)}  new working so far: {good}",
+                            f"  checked {done[0]}/{len(to_test)}  new working: {good}  "
+                            f"{rate:.0f}/s",
                             file=sys.stderr,
                         )
 
@@ -201,6 +248,9 @@ def main() -> None:
                 continue
             kept.append(b)
             kept_total += 1
+        for b in kept:
+            if not b.get("group"):
+                b["group"] = b.get("group_title") or "Undefined"
         kept.sort(key=lambda x: (x.get("group", ""), x.get("name", "").lower()))
         write_m3u(streams_dir / name, kept)
 

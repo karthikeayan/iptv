@@ -282,6 +282,11 @@ def main() -> None:
         blocks = []
         for b in parse_blocks_from_file(path):
             cats = cats_for(b["tvg_id"], channels, categories)
+            # External FAST playlists often lack iptv-org IDs — keep their group-title
+            if path.name.startswith("ext_") or cats == ["Undefined"]:
+                existing = (b.get("group_title") or "").strip()
+                if existing:
+                    cats = [existing]
             b["categories"] = cats
             b["group"] = primary(cats)
             b["is_1080"] = is_min_1080(b.get("name") or "")

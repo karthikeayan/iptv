@@ -1,0 +1,64 @@
+# Free FAST / public M3U sources (merged into working_all + working_1080 after health checks).
+# Prefer international/_all variants when available to reduce geo-lock.
+# Source inspiration: https://www.wirelesshack.org/best-free-m3u-playlist-urls.html
+
+sources:
+  - id: plutotv_all
+    name: Pluto TV
+    url: https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_all.m3u
+
+  - id: samsungtvplus_all
+    name: Samsung TV Plus
+    url: https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_all.m3u
+
+  - id: roku
+    name: The Roku Channel
+    url: https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/roku_all.m3u
+
+  - id: tubi
+    name: Tubi
+    url: https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/tubi_all.m3u
+
+  - id: plex
+    name: Plex
+    url: https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_all.m3u
+
+  - id: lg_us
+    name: LG Channels
+    url: https://www.apsattv.com/uslg.m3u
+
+  - id: vizio
+    name: Vizio WatchFree
+    url: https://www.apsattv.com/vizio.m3u
+
+  - id: whaletvplus
+    name: Whale TV Plus
+    url: https://www.apsattv.com/whaletvplus_all.m3u
+
+  - id: xiaomi
+    name: Xiaomi TV
+    url: https://www.apsattv.com/xiaomi.m3u
+
+  - id: xumo
+    name: XUMO
+    url: https://www.apsattv.com/xumo.m3u
+
+  - id: localnow
+    name: Local Now
+    url: https://www.apsattv.com/localnow.m3u
+
+  - id: vidaa
+    name: Vidaa TV
+    url: https://www.apsattv.com/vidaa.m3u
+
+  - id: firetv
+    name: Amazon Fire TV Channels
+    url: https://www.apsattv.com/firetv.m3u
+
+  - id: tcl
+    name: TCL Channel
+    url: https://www.apsattv.com/tcl.m3u
+
+  - id: free_tv
+    name: Free-TV
+    url: https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8

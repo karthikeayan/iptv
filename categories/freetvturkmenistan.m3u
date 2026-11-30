@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Altyn Asyr" tvg-logo="" tvg-chno="1" tvg-country="TM" group-title="Free-TV | Turkmenistan",Altyn Asyr
+https://alpha.tv.online.tm/hls/ch001.m3u8
+#EXTINF:-1 tvg-name="ARKADAG" tvg-logo="" tvg-chno="8" tvg-country="TM" group-title="Free-TV | Turkmenistan",ARKADAG
+https://alpha.tv.online.tm/hls/ch000.m3u8
+#EXTINF:-1 tvg-name="Ashgabat" tvg-logo="" tvg-chno="6" tvg-country="TM" group-title="Free-TV | Turkmenistan",Ashgabat
+https://alpha.tv.online.tm/hls/ch006.m3u8
+#EXTINF:-1 tvg-name="Miras" tvg-logo="" tvg-chno="3" tvg-country="TM" group-title="Free-TV | Turkmenistan",Miras
+https://alpha.tv.online.tm/hls/ch003.m3u8
+#EXTINF:-1 tvg-name="Türkmen Owazy" tvg-logo="" tvg-chno="5" tvg-country="TM" group-title="Free-TV | Turkmenistan",Türkmen Owazy
+https://alpha.tv.online.tm/hls/ch005.m3u8
+#EXTINF:-1 tvg-name="Türkmen Sporty" tvg-logo="" tvg-chno="4" tvg-country="TM" group-title="Free-TV | Turkmenistan",Türkmen Sporty
+https://alpha.tv.online.tm/hls/ch004.m3u8
+#EXTINF:-1 tvg-name="Türkmenistan" tvg-logo="" tvg-chno="7" tvg-country="TM" group-title="Free-TV | Turkmenistan",Türkmenistan
+https://alpha.tv.online.tm/hls/ch007.m3u8
+#EXTINF:-1 tvg-name="Yaslyk" tvg-logo="" tvg-chno="2" tvg-country="TM" group-title="Free-TV | Turkmenistan",Yaslyk
+https://alpha.tv.online.tm/hls/ch002.m3u8

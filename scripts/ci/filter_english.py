@@ -50,6 +50,9 @@ def filter_streams(streams_dir: Path) -> tuple[int, int]:
     channels, feeds, categories = load_api()
     kept = dropped = 0
     for path in sorted(streams_dir.glob("*.m3u")):
+        # External FAST sources are ingested separately (no iptv-org tvg-id language data)
+        if path.name.startswith("ext_"):
+            continue
         out = []
         for b in parse_blocks_from_file(path):
             if not is_english(b["tvg_id"], feeds):

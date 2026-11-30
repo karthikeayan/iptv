@@ -57,6 +57,10 @@ def parse_blocks_from_file(path: Path) -> list[dict]:
         m = re.search(r'tvg-id="([^"]*)"', meta[0])
         if m:
             tvg = m.group(1)
+        g = ""
+        gm = re.search(r'group-title="([^"]*)"', meta[0])
+        if gm:
+            g = gm.group(1).strip()
         name = meta[0].split(",", 1)[1] if "," in meta[0] else ""
         # Keep meta as header lines only + url separate for rewriting
         headers = [ln for ln in meta if ln.startswith("#")]
@@ -64,6 +68,7 @@ def parse_blocks_from_file(path: Path) -> list[dict]:
             {
                 "tvg_id": tvg,
                 "name": name,
+                "group_title": g,
                 "headers": headers,
                 "url": url,
                 "lines": headers + ([url] if url else []),
