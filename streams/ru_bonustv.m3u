@@ -1,1 +1,3 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" group-title="General",Arirang (576p)
+https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8

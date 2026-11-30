@@ -33,6 +33,8 @@ https://amg00145-letsplayinc-thepriceisright-xumo-eqq6a.amagi.tv/playlist.m3u8
 https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" group-title="Kids",Ninja Kidz TV (1080p)
 https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ToonGoggles.us@SD" group-title="Kids",Toon Goggles (720p) [Geo-blocked]
+https://tg-tg-xumo.otteravision.com/tg/tg/tg.m3u8
 #EXTINF:-1 tvg-id="TheDesignNetwork.us@SD" group-title="Lifestyle",The Design Network (1080p) [Geo-blocked]
 https://amg00441-amg00441c1-xumo-us-5144.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheJamieOliverChannel.us@SD" group-title="Lifestyle",The Jamie Oliver Channel (1080p)
@@ -41,6 +43,10 @@ https://jamieoliver-xumo.amagi.tv/playlist.m3u8
 https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8
 #EXTINF:-1 tvg-id="MovieSphere.us@US" group-title="Movies",MovieSphere (1080p)
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="Movies",OuterSphere (1080p) [Geo-blocked]
+https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-xumo/playlist.m3u8
+#EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" group-title="News",CBC News (1080p)
+https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="NBCNewsNOW.us@SD" group-title="News",NBC News Now (1080p)
 https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="ReutersTV.us@SD" group-title="News",Reuters Now (1080p)
@@ -71,6 +77,8 @@ https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
 https://baywatch-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CelebrityNameGame.us@SD" group-title="Series",Celebrity Name Game (1080p) [Geo-blocked]
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
+#EXTINF:-1 tvg-id="DesignatedSurvivor.us@SD" group-title="Series",Designated Survivor (1080p) [Geo-blocked]
+https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DoctorWhoClassic.us@US" group-title="Series",Doctor Who Classic (1080p)
 https://bbc-classicdrwho-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MidsomerMurders.us@SD" group-title="Series",Midsomer Murders (1080p)

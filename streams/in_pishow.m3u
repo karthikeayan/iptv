@@ -3,8 +3,6 @@
 https://cdn.pishow.tv/ott/live/224/master.m3u8
 #EXTINF:-1 tvg-id="DDIndia.in@SD" group-title="General",DD India (no logo) (576p)
 https://cdn.pishow.tv/ott/live/23/master.m3u8
-#EXTINF:-1 tvg-id="DDUrdu.in@SD" group-title="General",DD Urdu (720p)
-https://cdn.pishow.tv/ott/live/8/master.m3u8
 #EXTINF:-1 tvg-id="CVREnglish.in@SD" group-title="News",CVR English (720p)
 https://cdn.pishow.tv/ott/live/425/master.m3u8
 #EXTINF:-1 tvg-id="HornbillTV.in@SD" group-title="News",Hornbill TV (576p)

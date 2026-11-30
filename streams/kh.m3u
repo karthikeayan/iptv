@@ -1,1 +1,3 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="EACNewsTV.kh@SD" group-title="News",EAC News TV
+https://live.eac-news.com/LiveApp/streams/eacnews.m3u8

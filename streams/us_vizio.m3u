@@ -93,8 +93,6 @@ https://linear-896.frequency.stream/mt/vizio/896/hls/master/playlist.m3u8
 https://8bcca9f4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGhlUGV0Q29sbGVjdGl2ZV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KGTV" group-title="General",ABC 10 San Diego CA (KGTV) (1080p)
 https://amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCW.us@KTNVTV" group-title="General",ABC 13 Las Vegas NV (KTNV) (1080p)
-https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="KNXVTV611.us@HD" group-title="General",ABC 15 Phoenix AZ (KNXV) (1080p)
 https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WSBTV" group-title="General",ABC 2 Atlanta GA (WSBTV) (1080p) [Geo-blocked]
@@ -125,6 +123,8 @@ https://amg01438-amg01438c29-vizio-us-10903.playouts.now.amagi.tv/playlist.m3u8
 https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KGUNTV" group-title="General",ABC 9 Tucson AZ (KGUN) (1080p)
 https://amg01438-amg01438c3-vizio-us-10813.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KTRKTV" group-title="General",ABC KTRK-TV (1080p)
+https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AWEPlus.us@SD" group-title="General",AWE Plus (720p)
 https://aweencore-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheCW.us@KWCHDT" group-title="General",CBS 12 Wichita KS (KWCH) (1080p) [Geo-blocked]
@@ -213,6 +213,8 @@ https://amg00488-foxdigital-amg00488c3-vizio-us-899.playouts.now.amagi.tv/playli
 https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KMSPTV" group-title="General",FOX 9 Minneapolis MN (KMSP) (1080p) [Geo-blocked]
 https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WDRB" group-title="General",Fox WDRB (1080p)
+https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WPXI" group-title="General",NBC 11 Pittsburgh PA (WPXI) (1080p) [Geo-blocked]
 https://amg00327-coxmediagroup-wpxibreakingnews-vizious-pmku2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wpxibreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@KTVHDT" group-title="General",NBC 12 Helena MT (KTVH) (1080p)
@@ -223,8 +225,6 @@ https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WGBATV" group-title="General",NBC 26 Green Bay WI (WGBA) (1080p)
 https://amg01438-amg01438c31-vizio-us-10906.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCW.us@WAVE" group-title="General",NBC 3 Louisville KY (WAVE) (1080p) [Geo-blocked]
-https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WTMJTV" group-title="General",NBC 4 Milwaukee WI (WTMJ) (1080p)
 https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WSMVTV" group-title="General",NBC 4 Nashville TN (WSMV) (1080p) [Geo-blocked]
@@ -287,6 +287,8 @@ https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/a
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="LiveNOWfromFOX.us@SD" group-title="News",LiveNOW from FOX (720p)
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LocalNow.us@SD" group-title="News",Local Now (720p) [Geo-blocked]
+https://localnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="News12NewYork.us@SD" group-title="News",News 12 New York (1080p)
 https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="Newsmax2.us@SD" group-title="News",Newsmax 2 (1080p)
@@ -355,6 +357,8 @@ https://amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv/playlist.
 https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MidsomerMurders.us@SD" group-title="Series",Midsomer Murders (1080p)
 https://all3media-midsomer-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NashBridges.us@SD" group-title="Series",Nash Bridges (1080p) [Geo-blocked]
+https://amg00353-amg00353c35-vizio-us-8780.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Nosey.us@US" group-title="Series",Nosey (1080p) [Geo-blocked]
 https://amg00514-amg00514c7-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OnPatrolLive.us@HD" group-title="Series",On Patrol Live (1080p)
@@ -377,6 +381,8 @@ https://653db23c.wurl.com/v1/qvc_samsung/vizio_us/latest/main/hls/playlist.m3u8
 https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English" group-title="Sports",FIFA+ (1080p)
 https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" group-title="Sports",Fubo Sports Network (1080p)
+https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fubo_sports_network_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="Overtime.us@SD" group-title="Sports",Overtime (1080p)
 https://25f6ebf6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fT3ZlcnRpbWVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="Pac12Insider.us@SD" group-title="Sports",Pac 12 Insider (720p)
@@ -395,8 +401,6 @@ https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadi
 https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us@US" group-title="Sports",World Poker Tour (1080p)
 https://amg00218-wptenterprisesi-worldpokertour-vizious-higoh.amagi.tv/playlist/amg00218-wptenterprisesi-worldpokertour-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="GoTraveler.us@SD" group-title="Travel",GoTraveler (1080p) [Geo-blocked]
-https://amg09501-questar-amg09501c1-vizio-us-2907.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Portlandia.us@SD" group-title="Undefined",AMC: Portlandia (1080p)
 https://amc-portlandia-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BYUTV.us@SD" group-title="Undefined",BYUtv (1080p) [Geo-blocked]

@@ -15,6 +15,8 @@ https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 https://linear-11.frequency.stream/dist/plex/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.us@SD" group-title="Auto",Discovery Turbo (1080p) [Geo-blocked]
 https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.us@SD" group-title="Auto",Discovery Turbo (720p)
+http://41.205.93.154/ESPNNEWS/index.m3u8
 #EXTINF:-1 tvg-id="FunRoads.us@SD" group-title="Auto",Fun Roads (404p)
 http://104.143.4.5:2080/funroads.m3u8
 #EXTINF:-1 tvg-id="FunRoads.us@SD" group-title="Auto",Fun Roads (720p)
@@ -55,8 +57,14 @@ https://jmp2.uk/plu-63b48016d9dd51000828fa37.m3u8
 https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerNationTV.us@SD" group-title="Auto",PowerNation (1080p)
 https://amg01258-raycomsports-powernationnz-samsungnz-q92ks.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerNationTV.us@SD" group-title="Auto",POWERNATION (1080p)
+https://d1g3ue0w0jg45k.cloudfront.net/POWERNATION.m3u8
 #EXTINF:-1 tvg-id="PowerNationTV.us@SD" group-title="Auto",PowerNation (1080p) [Geo-blocked]
 https://amg01258-raycom-amg01258c1-vizio-us-780.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-powernation-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="REVNAction.us@SD" group-title="Auto",Rev'n Action (720p) [Geo-blocked]
+https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
+#EXTINF:-1 tvg-id="REVNAction.us@SD" group-title="Auto",Rev'n Action (720p) [Geo-blocked]
+https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8
 #EXTINF:-1 tvg-id="SPEEDVISION.us@SD" group-title="Auto",Speedvision (1080p)
 https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TopGear.uk@SD" group-title="Auto",Top Gear
@@ -78,4 +86,8 @@ https://jmp2.uk/plu-620239894757070008d4812d.m3u8
 #EXTINF:-1 tvg-id="TopGear.uk@SD" group-title="Auto",Top Gear (720p)
 https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
 #EXTINF:-1 tvg-id="TopGear.uk@SD" group-title="Auto",Top Gear (720p)
+https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="TopGear.uk@SD" group-title="Auto",Top Gear (720p)
 https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvCars.ch@INT" group-title="Auto",wedotv Cars (720p)
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8

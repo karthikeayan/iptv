@@ -1,1 +1,3 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="MyanmarInternationalTV.mm@SD" group-title="General",Myanmar International TV
+https://mrtvott.com/cache/MITV/master.m3u8

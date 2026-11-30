@@ -3,3 +3,5 @@
 https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8
 #EXTINF:-1 tvg-id="CCTV4America.cn@SD" group-title="General",CCTV-4 America
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="News",CGTN English
+https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8

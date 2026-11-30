@@ -3,6 +3,8 @@
 https://trinicricket.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="SmashRadioTT.tt@HD" group-title="Entertainment",Smash Radio TT (720p)
 https://nginx.smashradiott.com/hls/program/master.m3u8
+#EXTINF:-1 tvg-id="BizzTV.tt@SD" group-title="Lifestyle",Bizz TV (1080p)
+https://stream.bizzmedia.biz/bizz_tv/index.m3u8
 #EXTINF:-1 tvg-id="ScorchTV.tt@SD" group-title="Music",Scorch TV (1080p)
 https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="RiddimHopeTV.tt@SD" group-title="Religious",Riddim & Hope TV (720p)

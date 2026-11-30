@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa@SD" group-title="Culture",Saudi Thaqafiya TV (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
+#EXTINF:-1 tvg-id="316Channel.sa@SD" group-title="General",3.16 Channel (1080p)
+https://316hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MoviesAction.sa@SD" group-title="Movies",Movies Action (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 tvg-id="MoviesThriller.sa@SD" group-title="Movies",Movies Thriller (1080p)
