@@ -1,4 +1,4 @@
-# Daily CI pipeline
+# Playlist refresh CI pipeline
 
 Maintains this fork as **English + working + category-grouped** playlists.
 
@@ -26,4 +26,4 @@ python scripts/ci/daily_update.py --skip-sync
 
 ## Workflow
 
-`.github/workflows/daily_update.yml` runs daily at 01:00 UTC and on manual dispatch.
+`.github/workflows/daily_update.yml` runs twice weekly (Monday and Thursday at 01:00 UTC) and on manual dispatch.

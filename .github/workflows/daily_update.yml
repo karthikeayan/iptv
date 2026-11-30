@@ -2,8 +2,8 @@ name: daily-update
 
 on:
   schedule:
-    # 01:00 UTC daily
-    - cron: "0 1 * * *"
+    # 01:00 UTC, twice weekly (Monday and Thursday)
+    - cron: "0 1 * * 1,4"
   workflow_dispatch:
     inputs:
       full_retest:
