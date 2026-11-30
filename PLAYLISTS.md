@@ -56,8 +56,6 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_all.m3u
 
 ### By country / source (English only)
 
-Still available as individual files in [streams](streams):
-
 <details>
 <summary>Expand</summary>
 
