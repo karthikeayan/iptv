@@ -1,6 +1,6 @@
 ## Playlists
 
-Working-only channel lists from this fork.
+English-language working channels, grouped by category.
 
 ### All channels
 
@@ -8,9 +8,13 @@ Working-only channel lists from this fork.
 https://raw.githubusercontent.com/karthikeayan/iptv/master/working_all.m3u
 ```
 
-### By country / source
+### By category
 
-Replace `<FILENAME>` with a file from the [streams](streams) folder:
+```
+https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/<category>.m3u
+```
+
+### By country / source
 
 ```
 https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/<FILENAME>.m3u

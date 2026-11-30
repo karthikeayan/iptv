@@ -1,13 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1KZNTV.za@SD" group-title="South Africa | Freevisiontv",1KZN TV (576p)
+#EXTINF:-1 tvg-id="1KZNTV.za@SD" group-title="Entertainment",1KZN TV (576p)
 https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CapeTownTV.za@SD" group-title="South Africa | Freevisiontv",Cape Town TV (576p)
-https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="FaithAfrica.za@SD" group-title="South Africa | Freevisiontv",Faith Africa (576p)
-https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SowetoTV.za@SD" group-title="South Africa | Freevisiontv",Soweto TV (576p)
+#EXTINF:-1 tvg-id="SowetoTV.za@SD" group-title="Entertainment",Soweto TV (576p)
 https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TshwaneTV.za@SD" group-title="South Africa | Freevisiontv",Tshwane TV (576p)
+#EXTINF:-1 tvg-id="TshwaneTV.za@SD" group-title="Entertainment",Tshwane TV (576p)
 https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBRICSAfrica.za@SD" group-title="South Africa | Freevisiontv",TV BRICS Africa (1080p)
+#EXTINF:-1 tvg-id="CapeTownTV.za@SD" group-title="General",Cape Town TV (576p)
+https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBRICSAfrica.za@SD" group-title="General",TV BRICS Africa (1080p)
 https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="FaithAfrica.za@SD" group-title="Religious",Faith Africa (576p)
+https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8
