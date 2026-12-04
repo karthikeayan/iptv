@@ -1,5 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Public4KTV.np@HD" group-title="Entertainment",Public 4K TV
 http://103.180.240.141:8080/hls/main1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVTodayJanakpur.np@SD" group-title="Entertainment",TV Today Janakpur
+https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
 #EXTINF:-1 tvg-id="KantipurTV.np@HD" group-title="General",Kantipur TV
 https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8

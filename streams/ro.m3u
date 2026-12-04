@@ -53,10 +53,14 @@ https://live77cdn2.antenaplay.ro/live2_sdi09/live2_sdi09_2600k.m3u8
 #EXTINF:-1 tvg-id="AntenaPlayEvents.ro@SD" group-title="Sports",AntenaPlay Events (576p) [Not 24/7]
 https://live77cdn2.antenaplay.ro/live2_srt/live2_srt_3000k.m3u8
 #EXTINF:-1 tvg-id="Formula1AntenaPlay.ro@SD" group-title="Sports",Formula 1 AntenaPlay (576p) [Not 24/7]
-https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" group-title="Sports",NHL AntenaPlay (576p) [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8
 #EXTINF:-1 tvg-id="VoyoEvents.ro@SD" group-title="Sports",Voyo Events [Not 24/7]
 http://89.45.22.101:8011/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="VoyoEvents.ro@SD" group-title="Sports",Voyo Events [Not 24/7]
 http://89.45.22.101:8011/play/a002/index.m3u8
+#EXTINF:-1 tvg-id="PROTV.ro@HD" group-title="Undefined",PRO TV HD (1080p)
+http://91.235.165.117:8001/play/a08s/index.m3u8
+#EXTINF:-1 tvg-id="PROTVInternational.ro@SD" group-title="Undefined",PRO TV International (576p)
+http://85.14.32.26:8800/udp/239.100.10.209:5000

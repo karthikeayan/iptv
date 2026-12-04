@@ -1,10 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="NVKSakha.ru@SD" group-title="General",НВК Саха (1080p) [Not 24/7]
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.ru@SD" group-title="Kids",Nickelodeon (576p)
-http://s7.merlive.am/Nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="A1.ru@SD" group-title="Music",A1 (576p)
 http://s7.merlive.am/Amedia1/index.m3u8
+#EXTINF:-1 tvg-id="A1.ru@SD" group-title="Music",A1 (576p)
+http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="DanceHits80.ru@SD" group-title="Music",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="RT.ru@SD" group-title="News",RT (720p)

@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="PatefonaTV.il@SD" group-title="Classic",Patefona TV (720p)
+https://tv.patefona.com/tv/live.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il@SD" group-title="News",i24NEWS English World (1080p)
 https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il@SD" group-title="News",i24NEWS English World (1080p)
