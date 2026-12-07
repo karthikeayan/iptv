@@ -146,6 +146,8 @@ https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
 #EXTINF:-1 tvg-id="DiyaTV.us@SD" group-title="General",Diya TV (1080p)
 https://stream.diyatvinc.com/diya.m3u8
+#EXTINF:-1 tvg-id="DondeDieuTV.ng@SD" group-title="General",Don de Dieu TV (1080p)
+https://live.aloreisdigilab.com/master.m3u8
 #EXTINF:-1 tvg-id="FairgroundAICreatorTV.us@SD" group-title="General",Fairground AI Creator TV (1080p)
 https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8
 #EXTINF:-1 tvg-id="FilAmTVNetwork.us@HD" group-title="General",FilAmTV Network (1080p)
@@ -236,6 +238,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e
 https://video.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 tvg-id="MCN6MainChannel.us@SD" group-title="General",MCN6 (1080p) [Not 24/7]
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MAIN.smil/Playlist.m3u8
+#EXTINF:-1 tvg-id="MindanowNetwork.ph@HD" group-title="General",Mindanow Network (1080p)
+https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
 #EXTINF:-1 tvg-id="MMTV.mv@SD" group-title="General",MMTV (1080p)
 https://sendlive.online/hls/mmtv.m3u8
 #EXTINF:-1 tvg-id="MNBWorld.mn@SD" group-title="General",MNB World (1080p)

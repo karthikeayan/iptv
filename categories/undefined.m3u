@@ -137,6 +137,8 @@ https://amc-portlandia-1-us.xumo.wurl.tv/playlist.m3u8
 https://d1uvnirn6lhs2f.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerHD.ar@SD" group-title="Undefined",PowerHD (720p)
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
+#EXTINF:-1 tvg-id="PPPTV.ke@SD" group-title="Undefined",PPP TV (1080p)
+https://video.pppfan.com/hls/master.m3u8
 #EXTINF:-1 tvg-id="PraiseTV.pk@SD" group-title="Undefined",Praise TV (720p)
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PraiseTV.pk@SD" group-title="Undefined",Praise TV (720p)

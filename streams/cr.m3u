@@ -12,6 +12,10 @@ http://181.78.106.127:5000/play/ca042/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr@SD" group-title="Religious",Enlace (1080p)
 http://200.115.96.61:9090/play/a01r/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr@SD" group-title="Religious",Enlace (1080p)
+http://200.115.120.1:8000/play/ca114/index.m3u8
+#EXTINF:-1 tvg-id="Enlace.cr@SD" group-title="Religious",Enlace (1080p)
 http://201.207.54.159:8000/play/a0ea/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr@SD" group-title="Religious",Enlace (576p)
 http://177.234.247.66:9975/Enlace/index.m3u8
+#EXTINF:-1 tvg-id="Enlace.cr@SD" group-title="Religious",Enlace (576p)
+http://186.33.57.100:8000/play/a15t/index.m3u8

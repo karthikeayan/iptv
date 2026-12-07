@@ -57,6 +57,8 @@ https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8
 https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/playlist/amg01753-narrativeentert-popkids-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="Portlandia.us@SD" group-title="Undefined",Portlandia (1080p)
 https://amc-portlandia-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PPPTV.ke@SD" group-title="Undefined",PPP TV (1080p)
+https://video.pppfan.com/hls/master.m3u8
 #EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" group-title="Undefined",Prime Asia TV (1080p)
 http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" group-title="Undefined",Prime Asia TV (1080p)

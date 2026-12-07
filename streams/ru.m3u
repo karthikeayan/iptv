@@ -11,10 +11,14 @@ http://dancehits80.denvs.ru:8080/index.m3u8
 http://212.5.144.156:8080/rt/index.m3u8
 #EXTINF:-1 tvg-id="RT.ru@HD" group-title="News",RT HD (1080p)
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
+#EXTINF:-1 tvg-id="RT.ru@HD" group-title="News",RT HD (1080p)
+http://186.33.57.100:8000/play/a2sl/index.m3u8
 #EXTINF:-1 tvg-id="Okhotairybalka.ru@SD" group-title="Outdoor",Okhota i rybalka (1080p)
 https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Okhotairybalka.ru@SD" group-title="Outdoor",Okhota i rybalka (576p)
 http://s7.merlive.am/oxotairibalka/index.m3u8
+#EXTINF:-1 tvg-id="Okhotairybalka.ru@SD" group-title="Outdoor",Okhota i rybalka (576p)
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru@SD" group-title="Sports",MMA-TV.com (1080p)
 https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RTGint.ru@SD" group-title="Travel",RTG int.
