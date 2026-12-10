@@ -11,6 +11,8 @@ https://hls.botflix.tv/radioo/index.m3u8
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us@SD" group-title="Music",California Music Channel (1080p)
 https://cmc-kowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CelebTVUK.uk@HD" group-title="Music",Celeb TV UK (1080p)
+https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us@SD" group-title="Music",CMC California Music Channel (1080p) [Geo-blocked]
 https://cmc-ono.amagi.tv/hls/amagi_hls_data_cmcAAAAAA-cmc-ono/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us@SD" group-title="Music",CMC California Music Channel (1080p) [Geo-blocked]
@@ -81,6 +83,8 @@ https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
 http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
 #EXTINF:-1 tvg-id="PartyMix.ro@HD" group-title="Music",Party Mix HD (1080p)
 https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
+#EXTINF:-1 tvg-id="PleasantProgramming.us@HD" group-title="Music",Pleasant Programming (1080p)
+https://hls.botflix.tv/pleasant-programming/index.m3u8
 #EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca@SD" group-title="Music",Qello Concerts by Stingray (1080p)
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="QwestTV.fr@SD" group-title="Music",Qwest TV (1080p)
@@ -249,6 +253,8 @@ https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
 https://amg00056-vevotv-vevornb-vizious-emf6z.amagi.tv/playlist/amg00056-vevotv-vevornb-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="VevoRetroRock.us@SD" group-title="Music",Vevo Retro Rock (1080p)
 https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
+#EXTINF:-1 tvg-id="VH010.us@HD" group-title="Music",VH010 (1080p)
+https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-id="VH1.us@East" group-title="Music",VH1 (1080p)
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:-1 tvg-id="VideoMixTV.us@SD" group-title="Music",Video Mix TV (1080p)

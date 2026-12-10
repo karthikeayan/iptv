@@ -14,3 +14,9 @@ https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8
 http://170.83.16.50/ALJAZEERA/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa@English" group-title="News",Al Jazeera English (720p)
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" group-title="Sports",beIN Sports English 1 (576p)
+http://27.124.71.27/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish2.qa@SD" group-title="Sports",beIN Sports English 2 (576p)
+http://27.124.71.27/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish3.qa@SD" group-title="Sports",beIN Sports English 3 (576p)
+http://27.124.71.27/beIN_Sports_3/index.m3u8

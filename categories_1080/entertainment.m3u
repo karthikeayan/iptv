@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AE.us@East" group-title="Entertainment",A&E (1080p)
-#EXTVLCOPT:http-referrer=https://tvnow.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246
-https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8
 #EXTINF:-1 tvg-id="AdultSwim.us@East" group-title="Entertainment",Adult Swim (1080p) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="AdultSwimChannel5.us@SD" group-title="Entertainment",Adult Swim Channel 5 (1080p) [Geo-blocked]
@@ -43,6 +39,8 @@ https://buzzrota-ono.amagi.tv/playlist.m3u8
 https://buzzr-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Roar.us@WTVF" group-title="Entertainment",CBS 5 Nashville TN (WTVF) (1080p)
 https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CelebTVUK.uk@HD" group-title="Entertainment",Celeb TV UK (1080p)
+https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-id="Circle.us@SD" group-title="Entertainment",Circle (1080p)
 https://circle-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Circle.us@SD" group-title="Entertainment",Circle (1080p)
