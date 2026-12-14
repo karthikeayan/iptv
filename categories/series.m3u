@@ -387,6 +387,8 @@ https://amg00346-vizioinc-haunttvus-vizio-vizious-gczvd.amagi.tv/playlist/amg003
 https://aegis-cloudfront-1.tubi.video/69da419c-6bb2-473f-98c3-246153fc909b/playlist.m3u8
 #EXTINF:-1 tvg-id="HauntTV.ca@CA" group-title="Series",HauntTV CA (720p)
 https://jmp2.uk/plu-63934c218ef524000757b122.m3u8
+#EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" group-title="Series",HBO 2 Central Europe HD (1080p) [Geo-blocked]
+http://141.94.193.53/HBO2_HD/index.m3u8
 #EXTINF:-1 tvg-id="HellsKitchen.us@UK" group-title="Series",Hell's Kitchen
 https://jmp2.uk/plu-61c1871dac860c0007684974.m3u8
 #EXTINF:-1 tvg-id="HellsKitchen.us@UK" group-title="Series",Hell's Kitchen

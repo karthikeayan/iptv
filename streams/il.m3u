@@ -1,6 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="PatefonaTV.il@SD" group-title="Classic",Patefona TV (720p)
 https://tv.patefona.com/tv/live.m3u8
+#EXTINF:-1 tvg-id="DailyDramaChannel.il@SD" group-title="Entertainment",Daily Drama Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" group-title="Movies",FreeTV Movies Feel Good
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="KaraokeChannel.il@SD" group-title="Music",Karaoke Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il@SD" group-title="News",i24NEWS English World (1080p)
 https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il@SD" group-title="News",i24NEWS English World (1080p)

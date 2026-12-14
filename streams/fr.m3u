@@ -5,6 +5,8 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavo
 https://live.azenagroup.com/zenith/index.ll.m3u8
 #EXTINF:-1 tvg-id="zenith.fr@HD" group-title="Culture",zenith (1080p)
 https://live.azenagroup.com/zenith/index.m3u8
+#EXTINF:-1 tvg-id="TVAlsaceInternational.fr@HD" group-title="General",TV Alsace International (1080p)
+https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.fr@SD" group-title="Kids",Disney Channel
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
 #EXTINF:-1 tvg-id="FashionTVSecrets.fr@HD" group-title="Lifestyle",FashionTV Secrets (1080p)
