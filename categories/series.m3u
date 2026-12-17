@@ -599,6 +599,8 @@ https://jmp2.uk/plu-62e93d0a80d8d10008a0181e.m3u8
 https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="OnPatrolLive.us@HD" group-title="Series",On Patrol: Live (720p)
 https://a-cdn.klowdtv.com/live3/onpatrol_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" group-title="Series",OSN Series Prime (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="Series",OuterSphere
 https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="Series",OuterSphere (1080p)

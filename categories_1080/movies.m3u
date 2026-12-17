@@ -13,6 +13,8 @@ https://amc-scaresbyshudder-1-us.vizio.wurl.tv/playlist.m3u8
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #EXTINF:-1 tvg-id="CINDIETV.br@HD" group-title="Movies",CINDIE TV (1080p)
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 tvg-id="CinemaxAsia.sg@HD" group-title="Movies",Cinemax Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 #EXTINF:-1 tvg-id="CinemaxClassics.us@East" group-title="Movies",Cinemax Classics (1080p)
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 #EXTINF:-1 tvg-id="CinemaxHits.us@East" group-title="Movies",Cinemax Hits (1080p)
@@ -43,8 +45,13 @@ https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae04
 https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" group-title="Movies",HBO 2 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO2_HD/index.m3u8
+#EXTINF:-1 tvg-id="HBOAsia.sg@HD" group-title="Movies",HBO Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
 #EXTINF:-1 tvg-id="HBOCentralEurope.hu@HD" group-title="Movies",HBO Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO_HD/index.m3u8
+#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us@SD" group-title="Movies",HBO Signature Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
 #EXTINF:-1 tvg-id="HerSphere.us@SD" group-title="Movies",HerSphere (1080p) [Geo-blocked]
 https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="IFC.us@East" group-title="Movies",IFC (1080p)
@@ -97,6 +104,10 @@ https://amg02784-nollyafricafast-amg02784c1-cineverse-us-1124.playouts.now.amagi
 https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8
 #EXTINF:-1 tvg-id="NollyAfrica.uk@SD" group-title="Movies",Nolly Africa HD (1080p) [Geo-blocked]
 https://amg02784-amg02784c1-distrotv-latam-5650.playouts.now.amagi.tv/playlist/amg02784-nollyafricafast-nollyafricahd-distrotvlatam/playlist.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" group-title="Movies",OSN Movies Action (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" group-title="Movies",OSN Movies Hollywood (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="Movies",OuterSphere (1080p)
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="Movies",OuterSphere (1080p)
@@ -115,6 +126,8 @@ https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-o
 https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?ads.xumo_channelId=99951349
 #EXTINF:-1 tvg-id="ScaresbyShudder.us@SD" group-title="Movies",Scares by Shudder (1080p)
 https://wurlrainbowmedia.global.transmit.live/hls/68c49e4709574e8405506cb3/v1/amc_scaresbyshudder_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" group-title="Movies",TCM Middle East (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" group-title="Movies",Universal Cinema (1080p)
 http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" group-title="Movies",Universal Cinema (1080p)

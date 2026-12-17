@@ -32,3 +32,5 @@ https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
 http://88.212.15.50/live/real_madrid_tv/index.m3u8
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es@SD" group-title="Sports",Real Madrid TV English [Geo-blocked]
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@HD" group-title="Sports",Real Madrid TV English HD (1080p)
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8

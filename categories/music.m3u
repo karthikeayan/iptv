@@ -81,6 +81,8 @@ https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8
 https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8
 #EXTINF:-1 tvg-id="HopeChannelPROYECTOJA.cr@SD" group-title="Music",Hope Channel PROYECTO JA (360p)
 https://edge1-us-miami.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/0_1/index.m3u8
+#EXTINF:-1 tvg-id="HypeRadioTV.cw@SD" group-title="Music",Hype Radio TV (1080p)
+https://stream.hyperadio.nl/tv/master.m3u8
 #EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" group-title="Music",Hype Visual Radio (1080p)
 https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
 #EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" group-title="Music",iHypnosis TV (360p)

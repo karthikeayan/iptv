@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AfroturkTV.tr@SD" group-title="General",Afroturk TV (1080p)
+https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="MinikaGo.tr@SD" group-title="Kids",Minika Go (576p)
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 tvg-id="MinikaGo.tr@SD" group-title="Kids",Minika Go (720p)
