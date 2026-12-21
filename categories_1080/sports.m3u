@@ -3,10 +3,10 @@
 https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" group-title="Sports",ACC Digital Network (1080p) [Geo-blocked]
 https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="ACCNetwork.us@SD" group-title="Sports",ACC Network (1080p)
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" group-title="Sports",ACCDN (1080p)
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" group-title="Sports",ACCDN (1080p)
-https://aegis-cloudfront-1.tubi.video/a1e671ae-d1c2-4e39-99c7-889e83056fd2/playlist.m3u8
 #EXTINF:-1 tvg-id="ACLCornholeTV.us@SD" group-title="Sports",ACL Cornhole TV (1080p)
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" group-title="Sports",American Ninja Warrior (1080p)
@@ -29,12 +29,16 @@ https://bein-xtra-xumo.amagi.tv/playlist.m3u8
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 #EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" group-title="Sports",CBS Sports HQ (1080p) [Geo-blocked]
 https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
+#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca@SD" group-title="Sports",Cowboy Channel (1080p)
+https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au@SD" group-title="Sports",Cricket Gold (1080p)
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au@SD" group-title="Sports",Cricket Gold (1080p)
 https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au@SD" group-title="Sports",Cricket Gold (1080p)
 https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
+#EXTINF:-1 tvg-id="DAZN3.uk@Spain" group-title="Sports",DAZN 3 Spain (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@HD" group-title="Sports",DD Sports HD (1080p)
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@HD" group-title="Sports",DD Sports HD (1080p)
@@ -44,12 +48,10 @@ https://fta.ektv.in/live/280/master.m3u8
 https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
 #EXTINF:-1 tvg-id="DraftKingsNetwork.us@SD" group-title="Sports",DraftKings Network (1080p)
 https://d2obyvq5go60aw.cloudfront.net/DraftKings_Network.m3u8
-#EXTINF:-1 tvg-id="ElevenSports2.pl@SD" group-title="Sports",Eleven Sports 2 (1080p)
-http://92.114.85.87:8002/play/a00f/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports3.pl@SD" group-title="Sports",Eleven Sports 3 (1080p)
-http://92.114.85.87:8002/play/a00g/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports4.pl@SD" group-title="Sports",Eleven Sports 4 (1080p)
-http://92.114.85.87:8002/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.us@SD" group-title="Sports",ESPN (1080p)
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2.us@SD" group-title="Sports",ESPN 2 (1080p)
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 #EXTINF:-1 tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD" group-title="Sports",ESPN8 The Ocho (1080p)
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 tvg-id="EurovisionSport.uk@Europe" group-title="Sports",Eurovision Sport (1080p)
@@ -64,6 +66,8 @@ https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FloRacing.us@HD" group-title="Sports",FloRacing 24/7 (1080p)
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxSports2.us@HD" group-title="Sports",Fox Sports 2 (1080p)
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 #EXTINF:-1 tvg-id="FoxSportsNews.au@SD" group-title="Sports",Fox Sports News (1080p)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" group-title="Sports",fubo Sports Network (1080p)
@@ -110,10 +114,10 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_cha
 https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="NFLChannel.us@SD" group-title="Sports",NFL Channel (1080p) [Geo-blocked]
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
+#EXTINF:-1 tvg-id="NFLNetwork.us@SD" group-title="Sports",NFL Network (1080p)
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us@SD" group-title="Sports",NHL Network (1080p)
 https://nhl-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NHLNetwork.us@SD" group-title="Sports",NHL Network (1080p)
-https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8
 #EXTINF:-1 tvg-id="NHRATV.us@SD" group-title="Sports",NHRA TV (1080p)
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 #EXTINF:-1 tvg-id="OmanSportsTV.om@SD" group-title="Sports",Oman Sports TV (1080p) [Not 24/7]
@@ -138,6 +142,8 @@ https://pb-783hpus5r91wv.akamaized.net/playlist.m3u8
 https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PremierSports.ph@SD" group-title="Sports",Premier Sports (1080p)
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-id="PremierSports1.ie@SD" group-title="Sports",Premier Sports 1 (1080p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
 #EXTINF:-1 tvg-id="PremierSports2.ph@SD" group-title="Sports",Premier Sports 2 (1080p)
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="RACERInternational.pl@FAST" group-title="Sports",RACER International (1080p)
@@ -178,6 +184,8 @@ https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/
 https://e7c8f7d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVi0xX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@US" group-title="Sports",Red Bull TV US (1080p)
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="SECNetwork.us@SD" group-title="Sports",SEC Network (1080p)
+http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge@SD" group-title="Sports",Setanta Sports+ Georgia (1080p)
 http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="SportsFirstTV.us@SD" group-title="Sports",Sports First TV (1080p)
@@ -244,6 +252,8 @@ https://unbeaten-tcl.amagi.tv/playlist.m3u8
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/UnbeatenSports-v2/playlist.m3u8
 #EXTINF:-1 tvg-id="Unbeaten.us@SD" group-title="Sports",Unbeaten Sports Channel (1080p)
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
+#EXTINF:-1 tvg-id="WillowSports.us@SD" group-title="Sports",Willow Sports (1080p)
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" group-title="Sports",Willow Sports (1080p)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" group-title="Sports",Willow Sports (1080p) [Geo-blocked]

@@ -1,5 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="DaystarTV.us@SD" group-title="Religious",Daystar TV (1080p)
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca@SD" group-title="Undefined",Cowboy Channel (1080p)
+#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca@SD" group-title="Sports",Cowboy Channel (1080p)
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8

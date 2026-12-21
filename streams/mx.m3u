@@ -5,6 +5,8 @@ http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD" group-title="Comedy",Distrito Comedia (1080p)
 https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
+#EXTINF:-1 tvg-id="DistritoComedia.mx@SD" group-title="Comedy",Distrito Comedia (720p)
+https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleHit.mx@SD" group-title="Music",TeleHit (1080p)
 http://186.148.196.100:8000/play/a01s
 #EXTINF:-1 tvg-id="TeleHit.mx@SD" group-title="Music",TeleHit (1080p)

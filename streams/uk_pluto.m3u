@@ -81,6 +81,8 @@ https://jmp2.uk/plu-5ca1da6c593a5d78f0e7edce.m3u8
 https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
 #EXTINF:-1 tvg-id="Andromeda.us@UK" group-title="Series",Andromeda
 https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8
+#EXTINF:-1 tvg-id="BeyondBeliefFactorFiction.us@UK" group-title="Series",Beyond Belief: Fact or Fiction
+https://jmp2.uk/plu-611f85396abc84000738417b.m3u8
 #EXTINF:-1 tvg-id="CagneyLacey.de@GB" group-title="Series",Cagney & Lacey
 https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
 #EXTINF:-1 tvg-id="Cops.us@SD" group-title="Series",COPS
@@ -135,8 +137,6 @@ https://jmp2.uk/plu-696e024a7e92438c27a425a8.m3u8
 https://jmp2.uk/plu-6627621d56fc840008e47c90.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us@UK" group-title="Sports",World Poker Tour
 https://jmp2.uk/plu-5ad8d796e738977e2c31094a.m3u8
-#EXTINF:-1 tvg-id="BeyondBeliefFactorFiction.us@UK" group-title="Undefined",Beyond Belief: Fact or Fiction
-https://jmp2.uk/plu-611f85396abc84000738417b.m3u8
 #EXTINF:-1 tvg-id="Pop.uk@SD" group-title="Undefined",POP (720p)
 https://jmp2.uk/plu-664c94e80120f40008b860f0.m3u8
 #EXTINF:-1 tvg-id="RugbyPassTV.uk@SD" group-title="Undefined",Rugby Pass TV (720p)

@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AdinkraTV.gh@SD" group-title="Undefined",Adinkra TV (1080p)
 https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
-#EXTINF:-1 tvg-id="Portlandia.us@SD" group-title="Undefined",AMC: Portlandia (1080p)
-https://amc-portlandia-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WATCDT571.us@HD" group-title="Undefined",Atlanta's 57 WATC 57.1 (720p)
 https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8
 #EXTINF:-1 tvg-id="WATCDT572.us@HD" group-title="Undefined",Atlanta's 57 WATC TOO 57.2 (720p)
@@ -11,24 +9,12 @@ https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_006/playlist.m3u8
 #EXTINF:-1 tvg-id="BHTV35.us@SD" group-title="Undefined",Beverly Hills Television 35 (720p)
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_007/playlist.m3u8
-#EXTINF:-1 tvg-id="BeyondBeliefFactorFiction.us@UK" group-title="Undefined",Beyond Belief: Fact or Fiction
-https://jmp2.uk/plu-611f85396abc84000738417b.m3u8
-#EXTINF:-1 tvg-id="Bounce.us@SD" group-title="Undefined",Bounce (720p)
-http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
-#EXTINF:-1 tvg-id="Bravo.us@East" group-title="Undefined",Bravo (720p)
-http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 tvg-id="BrideTV.ng@SD" group-title="Undefined",Bride TV (576p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BritAsiaTV.uk@HD" group-title="Undefined",Brit Asia TV (1080p)
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-id="BuzzfeedUnsolved.pl@FAST" group-title="Undefined",Buzzfeed Unsolved (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099
-#EXTINF:-1 tvg-id="BYUTV.us@SD" group-title="Undefined",BYU TV (1080p) [Geo-blocked]
-https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BYUTV.us@SD" group-title="Undefined",BYUtv (1080p)
-https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8
-#EXTINF:-1 tvg-id="BYUTV.us@SD" group-title="Undefined",BYUtv (1080p) [Geo-blocked]
-https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CTV.us@SD" group-title="Undefined",Calabasas Channel (480p)
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/calabasas/G0009_003/playlist.m3u8
 #EXTINF:-1 tvg-id="CanadaOne.ca@SD" group-title="Undefined",Canada One (720p) [Not 24/7]
@@ -43,8 +29,6 @@ https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8
 https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8
 #EXTINF:-1 tvg-id="SpaceScienceNow.us@SD" group-title="Undefined",Cosmic Frontiers (1080p) [Geo-blocked]
 https://amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowmainus-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca@SD" group-title="Undefined",Cowboy Channel (1080p)
-https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 #EXTINF:-1 tvg-id="CrimenesImperfectos.us@SD" group-title="Undefined",Crímenes imperfectos
 https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8
 #EXTINF:-1 tvg-id="DungeonTV.us@SD" group-title="Undefined",Dungeon TV (720p)
@@ -62,8 +46,6 @@ https://amg00090-blueantcanada-amg00090c4-samsung-nz-820.playouts.now.amagi.tv/p
 #EXTINF:-1 tvg-id="Homeful.ca@US" group-title="Undefined",Homeful (1080p)
 https://dn8a6xbnfncub.cloudfront.net/Homeful_US.m3u8
 #EXTINF:-1 tvg-id="Homeful.ca@US" group-title="Undefined",Homeful (1080p)
-https://aegis-cloudfront-1.tubi.video/9f31e187-3d43-4ed0-81ba-63bd3bc560aa/playlist.m3u8
-#EXTINF:-1 tvg-id="Homeful.ca@US" group-title="Undefined",Homeful (1080p)
 https://amg01515-blueskyeenterta-homefulusa-vizious-lreuq.amagi.tv/playlist/amg01515-blueskyeenterta-homefulusa-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Homeful.ca@US" group-title="Undefined",Homeful (1080p)
 https://amg00090-blueantllc-homefull-xumo-rn9cd.amagi.tv/playlist.m3u8
@@ -77,14 +59,8 @@ https://jmp2.uk/plu-64fb1f6e6625510008c00848.m3u8
 https://jmp2.uk/plu-66df8aa7abec540008ca8cb6.m3u8
 #EXTINF:-1 tvg-id="HSTV.in@SD" group-title="Undefined",HSTV (720p)
 https://live.castmaxcloud.com/live/hstv.m3u8
-#EXTINF:-1 tvg-id="IONMystery.us@SD" group-title="Undefined",ION Mystery (1080p)
-https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="KordiaTV.nz@SD" group-title="Undefined",Kordia TV (1080p)
-https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 #EXTINF:-1 tvg-id="KpopMix.ar@SD" group-title="Undefined",Kpop Mix (720p)
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
-#EXTINF:-1 tvg-id="TLN.ca@KQSL" group-title="Undefined",KQSL Channel 8 (720p)
-https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8
 #EXTINF:-1 tvg-id="KTOO360TV.us@KTOOTV" group-title="Undefined",KTOO 360TV 3 (FNX) (1080p)
 https://api.v3.invintus.com/StreamURI/persis/2147483647/KTOO360TV.stream/media.m3u8
 #EXTINF:-1 tvg-id="TAPTVChannel23.us@SD" group-title="Undefined",Lompoc TAP TV Channel 23 (720p)
@@ -121,10 +97,6 @@ https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8
 https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/playlist/amg01753-narrativeentert-popkids-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="Pop.uk@SD" group-title="Undefined",POP (720p)
 https://jmp2.uk/plu-664c94e80120f40008b860f0.m3u8
-#EXTINF:-1 tvg-id="Portlandia.us@SD" group-title="Undefined",Portlandia (1080p)
-https://amc-portlandia-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Portlandia.us@SD" group-title="Undefined",Portlandia (720p)
-https://d1uvnirn6lhs2f.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerHD.ar@SD" group-title="Undefined",PowerHD (720p)
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
 #EXTINF:-1 tvg-id="PPPTV.ke@SD" group-title="Undefined",PPP TV (1080p)
@@ -133,18 +105,12 @@ https://video.pppfan.com/hls/master.m3u8
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PraiseTV.pk@SD" group-title="Undefined",Praise TV (720p)
 https://pixelsmedia.live/livepraisetv/index.m3u8
-#EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" group-title="Undefined",Prime Asia TV (1080p)
-http://primeasia.selfip.net/Samsung/index.m3u8
-#EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" group-title="Undefined",Prime Asia TV (1080p)
-https://stream.ottlive.co.in/primeasia/index.m3u8
 #EXTINF:-1 tvg-id="PROTV.ro@HD" group-title="Undefined",PRO TV HD (1080p)
 http://91.235.165.117:8001/play/a08s/index.m3u8
 #EXTINF:-1 tvg-id="PROTVInternational.ro@SD" group-title="Undefined",PRO TV International (576p)
 http://85.14.32.26:8800/udp/239.100.10.209:5000
 #EXTINF:-1 tvg-id="Pulse95Radio.ae@SD" group-title="Undefined",Pulse95 Radio (1080p)
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
-#EXTINF:-1 tvg-id="PursuitChannel.us@SD" group-title="Undefined",Pursuit Channel (720p)
-https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="RaiItalia.it@EuropeAfrica" group-title="Undefined",Rai Italia (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
@@ -155,14 +121,6 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
 https://dt9mwqwe98q7o.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="RaveTV.ng@SD" group-title="Undefined",Rave TV (576p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" group-title="Undefined",Real America's Voice (720p)
-https://a-cdn.klowdtv.com/live2/rav_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" group-title="Undefined",Real America's Voice (720p)
-https://d2jiqiw4g5lj5k.cloudfront.net/AVSamsung/AVSamsung.m3u8
-#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" group-title="Undefined",Real America's Voice (720p)
-https://cba95922.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW1lcmljYXNWb2ljZV9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="RealAmericasVoice.us@KPVMLD" group-title="Undefined",Real America's Voice KPVM-LD (1080p)
-https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
 #EXTINF:-1 tvg-id="RealWild.uk@SD" group-title="Undefined",Real Wild (1080p)
 https://lds-realwild-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RealWild.uk@SD" group-title="Undefined",Real Wild (1080p)
@@ -179,8 +137,6 @@ https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
 https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
 #EXTINF:-1 tvg-id="RevandRoll.us@SD" group-title="Undefined",Rev and Roll (720p)
 https://d39nqr4d4h6cv6.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="Revolt.us@SD" group-title="Undefined",Revolt (720p)
-http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:-1 tvg-id="RCTV.us@SD" group-title="Undefined",Rifle Community TV RCTV (Rifle CO) (720p)
 https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ROVTV.za@SD" group-title="Undefined",ROV TV (576p)
@@ -193,12 +149,10 @@ http://41.180.140.146:4200/bysid/2117
 https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
 #EXTINF:-1 tvg-id="RugbyPassTV.uk@SD" group-title="Undefined",RugbyPass TV (720p)
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="RVTV.us@HD" group-title="Undefined",RVTV (1080p)
-https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8
-#EXTINF:-1 tvg-id="RVTV.us@HD" group-title="Undefined",RVTV (1080p)
-https://rvtv-orka.b-cdn.net/RVTV-ORKA/index.m3u8
-#EXTINF:-1 tvg-id="RVTV.us@HD" group-title="Undefined",RVTV (1080p) [Geo-blocked]
-https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8
+#EXTINF:-1 tvg-id="S4C.uk@SD" group-title="Undefined",S4C (1080p) [Geo-blocked]
+https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd
+#EXTINF:-1 tvg-id="S4C.uk@SD" group-title="Undefined",S4C (1080p) [Geo-blocked]
+https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-hls.m3u8
 #EXTINF:-1 tvg-id="SalvationTV.ng@SD" group-title="Undefined",Salvation TV (576p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SamsungWildlife.us@SD" group-title="Undefined",Samsung Wild Life (720p) [Geo-blocked]
@@ -207,10 +161,6 @@ https://pb-olm46bexcljjf.akamaized.net/Samsung_Wild_Life.m3u8
 https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
 #EXTINF:-1 tvg-id="SardariTV.ca@SD" group-title="Undefined",Sardari TV (1080p) [Not 24/7]
 http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8
-#EXTINF:-1 tvg-id="SciFi.pl@SD" group-title="Undefined",Sci Fi (1080p)
-http://92.114.85.87:8003/play/a007/index.m3u8
-#EXTINF:-1 tvg-id="SECNetwork.us@SD" group-title="Undefined",SEC Network (1080p)
-http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="ShemarooBollywood.us@SD" group-title="Undefined",Shemaroo Bollywood (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="ShemarooBollywood.us@SD" group-title="Undefined",Shemaroo Bollywood (1080p) [Geo-blocked]
@@ -250,12 +200,10 @@ https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8
 https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8
 #EXTINF:-1 tvg-id="TBNUkraine.us@SD" group-title="Undefined",TBN Україна (720p)
 https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8
-#EXTINF:-1 tvg-id="TCT.us@SD" group-title="Undefined",TCT (1080p)
-https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
-#EXTINF:-1 tvg-id="TCT.us@SD" group-title="Undefined",TCT (1080p)
-https://d16yptpbiuldtt.cloudfront.net/0b4ebb8be00f40ee83c024f661a85dcd/index.m3u8
 #EXTINF:-1 tvg-id="TED.us@SD" group-title="Undefined",TED (1080p)
 https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
+#EXTINF:-1 tvg-id="TemeculaTV.us@SD" group-title="Undefined",Temecula TV (Temecula CA) (1080p)
+https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="Tempe11.us@SD" group-title="Undefined",Tempe Channel 11
 https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/tempe/G0355_003/chunklist.m3u8
 #EXTINF:-1 tvg-id="TFX.fr@SD" group-title="Undefined",TFX (1080p)
@@ -274,22 +222,12 @@ https://jmp2.uk/plu-6391cef9edb23c0008598cee.m3u8
 https://jmp2.uk/plu-6391df52d146a40007c265f3.m3u8
 #EXTINF:-1 tvg-id="TheWalkTV.us@SD" group-title="Undefined",The Walk TV
 https://wggstv16.ddns.net:9953/hls/walk1.m3u8
-#EXTINF:-1 tvg-id="TheGrioTV.us@SD" group-title="Undefined",TheGrio (720p)
-https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="TheGrioTV.us@FAST" group-title="Undefined",TheGrio TV FAST (1080p)
-https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheGrioTV.us@FAST" group-title="Undefined",TheGrio TV FAST (1080p)
-https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheGrioTV.us@FAST" group-title="Undefined",TheGrio TV FAST (720p)
-https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TNAWrestlingChannel.pl@SD" group-title="Undefined",TNA Wrestling (720p)
 https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
 #EXTINF:-1 tvg-id="TNAWrestlingChannel.pl@SD" group-title="Undefined",TNA Wrestling Channel (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
 #EXTINF:-1 tvg-id="TNN16.th@SD" group-title="Undefined",TNN16 (576p)
 https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Colombia" group-title="Undefined",TNT Latin America Colombia (1080p)
-http://181.78.211.244:8005/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="TOPBarca.pl@SD" group-title="Undefined",TOP Barca (1080p)
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="TOPBarca.pl@SD" group-title="Undefined",TOP Barca (1080p) [Geo-blocked]
@@ -304,10 +242,6 @@ https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
 https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8
 #EXTINF:-1 tvg-id="Toronto360TV.ca@SD" group-title="Undefined",Toronto 360 TV (720p) [Not 24/7]
 http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
-#EXTINF:-1 tvg-id="TribecaChannel.us@SD" group-title="Undefined",Tribeca Channel (1080p) [Geo-blocked]
-https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TribecaChannel.us@SD" group-title="Undefined",Tribeca Channel (1080p) [Geo-blocked]
-https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TrueCrimeNow.us@SD" group-title="Undefined",True Crime Now
 https://jmp2.uk/plu-69dd5d9dceddf13a1a7e39c2.m3u8
 #EXTINF:-1 tvg-id="TrueCrimeNow.us@SD" group-title="Undefined",True Crime Now (1080p)
@@ -318,10 +252,6 @@ https://amg00376-magellan-amg00376c11-rakuten-us-1700.playouts.now.amagi.tv/play
 https://amg00376-magellan-amg00376c12-samsung-nz-1727.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowaunzin-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="TrueHistory.us@SD" group-title="Undefined",True History (720p)
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="truTV.us@East" group-title="Undefined",truTV (720p) [Geo-blocked]
-https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="truTV.us@West" group-title="Undefined",truTV West (720p) [Geo-blocked]
-https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TSTV.us@SD" group-title="Undefined",TSTV (720p)
 https://reflector.watchtstv.com/hls/livestream.m3u8
 #EXTINF:-1 tvg-id="TV3.gh@SD" group-title="Undefined",TV3 (1080p)
@@ -348,12 +278,6 @@ http://88.212.7.14/live/viasat6/index.m3u8
 #EXTINF:-1 tvg-id="Viasat2.hu@SD" group-title="Undefined",Viasat2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat2/index.m3u8
-#EXTINF:-1 tvg-id="VICETV.us@SD" group-title="Undefined",VICE (1080p)
-https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8
-#EXTINF:-1 tvg-id="VICETV.us@SD" group-title="Undefined",VICE TV (1080p)
-http://23.237.104.106:8080/USA_VICETV/index.m3u8
-#EXTINF:-1 tvg-id="VICETV.us@SD" group-title="Undefined",Vice TV (1080p)
-https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="VietnamToday.vn@HD" group-title="Undefined",Vietnam Today (1080p)
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
 #EXTINF:-1 tvg-id="VSiN.us@SD" group-title="Undefined",VSiN (720p)
@@ -382,8 +306,6 @@ https://wggstv16.ddns.net:9953/hls/WGGS1.m3u8
 https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8
 #EXTINF:-1 tvg-id="iHolyfieldTV.us@WHPSCD" group-title="Undefined",WHPS Detroit (614p)
 https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8
-#EXTINF:-1 tvg-id="WildTV.ca@SD" group-title="Undefined",Wild TV (1080p)
-https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 #EXTINF:-1 tvg-id="WindowTV.us@SD" group-title="Undefined",Window TV (720p)
 https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
 #EXTINF:-1 tvg-id="WineWatchesWhiskey.us@HD" group-title="Undefined",Wine Watches & Whiskey (1080p)
@@ -402,15 +324,9 @@ https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
 https://womensnetwork-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WomensSportsNetwork.us@SD" group-title="Undefined",Women's Sports Network (720p)
 https://jmp2.uk/plu-686d8dd294a028da3ac59566.m3u8
-#EXTINF:-1 tvg-id="WomensSportsNetwork.us@SD" group-title="Undefined",Women's Sports Network (720p)
-https://aegis-cloudfront-1.tubi.video/e974981b-bbcd-42a3-a6c1-6c25e14f10bd/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldBilliards.pl@SD" group-title="Undefined",World Billiards TV (720p)
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldHarvestTV.us@SD" group-title="Undefined",World Harvest TV (360p)
-https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="WVVHCD181.us@HD" group-title="Undefined",WVVH-CD 18.1 (720p)
 https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
-#EXTINF:-1 tvg-id="YesNetwork.us@SD" group-title="Undefined",Yes Network (720p)
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="ZeeTVAsiaPacific.sg@SD" group-title="Undefined",Zee TV Asia Pacific (720p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8

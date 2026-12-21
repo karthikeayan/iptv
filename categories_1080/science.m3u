@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="DiscoveryScience.us@SD" group-title="Science",Discovery Science (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/science/index.m3u8
 #EXTINF:-1 tvg-id="InWonder.nl@SD" group-title="Science",InWonder (1080p)
 https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="InWonder.nl@SD" group-title="Science",InWonder (1080p)

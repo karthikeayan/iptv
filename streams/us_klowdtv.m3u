@@ -15,6 +15,8 @@ https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live3/jltv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="LawCrime.us@SD" group-title="Documentary",Law & Crime (720p)
 https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@SD" group-title="Documentary",Love Nature (720p) [Geo-blocked]
+https://bamus-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Reelz.us@SD" group-title="Documentary",Reelz (720p)
 https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="ReelzFamousInfamous.us@HD" group-title="Documentary",Reelz Famous & Infamous (720p)
@@ -39,6 +41,8 @@ https://amg00779-latv-amg00779c1-klowdtv-us-2135.playouts.now.amagi.tv/playlist/
 https://a-cdn.klowdtv.com/live2/petstv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="RightNowTV.us@SD" group-title="Entertainment",RightNow TV (720p)
 https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="TheGrioTV.us@SD" group-title="Entertainment",TheGrio (720p)
+https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="AWE.us@SD" group-title="General",AWE (720p)
 https://a-cdn.klowdtv.com/live1/awe_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="AWEInternational.us@SD" group-title="General",AWE International (720p)
@@ -79,14 +83,16 @@ https://a-cdn.klowdtv.com/live2/newsmax_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="OANPlus.us@SD" group-title="News",OAN Plus (720p)
 https://a-cdn.klowdtv.com/live1/oane/playlist.m3u8
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" group-title="News",Real America's Voice (720p)
+https://a-cdn.klowdtv.com/live2/rav_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFirstTV.us@SD" group-title="News",Redseat The First (720p)
 https://a-cdn.klowdtv.com/live2/thefirst_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="SalemNewsChannel.us@SD" group-title="News",Salem News Channel (720p) [Geo-blocked]
 https://amg00732-salemmediagroup-salemnews-klowdtv-79zyj.amagi.tv/playlist/amg00732-salemmediagroup-salemnews-klowdtv/playlist.m3u8
 #EXTINF:-1 tvg-id="USATODAY.us@SD" group-title="News",USA TODAY (720p)
 https://a-cdn.klowdtv.com/live3/usatoday_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="LoveNature.ca@SD" group-title="Outdoor",Love Nature (720p) [Geo-blocked]
-https://bamus-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PursuitChannel.us@SD" group-title="Outdoor",Pursuit Channel (720p)
+https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TBN.us@East" group-title="Religious",TBN+ (720p)
 https://a-cdn.klowdtv.com/live3/tbn_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="OnPatrolLive.us@HD" group-title="Series",On Patrol: Live (720p)
@@ -123,12 +129,6 @@ https://amg00218-wptenterprisesi-worldpokertour-klowdtv-5619e.amagi.tv/playlist/
 https://amg09501-amg09501c1-klowdtv-us-2398.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-klowdtvus/playlist.m3u8
 #EXTINF:-1 tvg-id="MyDestinationTV.us@SD" group-title="Travel",MyDestination.TV (720p)
 https://a-cdn.klowdtv.com/live2/mydestinationtv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="PursuitChannel.us@SD" group-title="Undefined",Pursuit Channel (720p)
-https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" group-title="Undefined",Real America's Voice (720p)
-https://a-cdn.klowdtv.com/live2/rav_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="TheGrioTV.us@SD" group-title="Undefined",TheGrio (720p)
-https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="Wired2FishTV.us@SD" group-title="Undefined",Wired2Fish (720p) [Geo-blocked]
 https://wire2fish-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheWeatherChannel.us@SD" group-title="Weather",The Weather Channel (720p)

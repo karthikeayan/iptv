@@ -87,7 +87,5 @@ https://jmp2.uk/plu-620239894757070008d4812d.m3u8
 https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
 #EXTINF:-1 tvg-id="TopGear.uk@SD" group-title="Auto",Top Gear (720p)
 https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="TopGear.uk@SD" group-title="Auto",Top Gear (720p)
-https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8
 #EXTINF:-1 tvg-id="wedotvCars.ch@INT" group-title="Auto",wedotv Cars (720p)
 https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8

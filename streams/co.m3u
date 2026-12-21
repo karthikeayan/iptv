@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="RaizalTV.co@SD" group-title="Culture",Raizal TV (1080p)
 http://190.60.41.52:25000/play/a03f/index.m3u8
+#EXTINF:-1 tvg-id="MCITelevision.co@SD" group-title="Family",MCI Television (720p)
+https://co.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 tvg-id="MCITelevision.co@SD" group-title="Family",MCI Televisión (1080p)
 https://video.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVClassic.co@SD" group-title="Music",Memorias TV Classic (1080p)
