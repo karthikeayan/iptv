@@ -590,7 +590,7 @@ https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="OnPatrolLive.us@HD" group-title="Series",On Patrol: Live (720p)
 https://a-cdn.klowdtv.com/live3/onpatrol_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" group-title="Series",OSN Series Prime (1080p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="Series",OuterSphere
 https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="Series",OuterSphere (1080p)
@@ -718,6 +718,8 @@ https://jmp2.uk/plu-5f21e7b24744c60007c1f6fc.m3u8
 https://amg00627-amg00627c16-samsung-nz-2811.playouts.now.amagi.tv/playlist/amg00627-banijayfast-survivor-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="Survivor.us@SD" group-title="Series",Survivor (1080p)
 https://amg00627-banijaygroup-surviour-uk-samsunguk-uyz22.amagi.tv/playlist/amg00627-banijaygroup-survivor-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="SYFY.us@East" group-title="Series",SYFY (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
 #EXTINF:-1 tvg-id="SYFY.us@East" group-title="Series",SYFY (720p)
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-id="Telecyan.us@HD" group-title="Series",Telecyan (720p)
@@ -744,8 +746,6 @@ https://pb-yxyesssss0re7.akamaized.net/v1/cinedigm_entertainment_corp_thebobross
 https://jmp2.uk/plu-64f8a22a3efb510008245df0.m3u8
 #EXTINF:-1 tvg-id="TheChallenge.us@SD" group-title="Series",The Challenge
 https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8
-#EXTINF:-1 tvg-id="TheChatShowChannel.uk@SD" group-title="Series",The Chat Show Channel (1080p)
-https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="TheChatShowChannel.uk@SD" group-title="Series",The Chat Show Channel (1080p)
 https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheConners.us@SD" group-title="Series",The Conners

@@ -65,6 +65,8 @@ https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
 https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.us@East" group-title="Comedy",Comedy Central (1080p)
 http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.us@East" group-title="Comedy",Comedy Central (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/comedy_central/index.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.se@DK" group-title="Comedy",Comedy Central (720p)
 https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.uk@SD" group-title="Comedy",Comedy Central (720p)
@@ -87,8 +89,6 @@ https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD" group-title="Comedy",Distrito Comedia (1080p)
 http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
-#EXTINF:-1 tvg-id="DistritoComedia.mx@SD" group-title="Comedy",Distrito Comedia (1080p)
-https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD" group-title="Comedy",Distrito Comedia (720p)
 https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="DryBarComedyPlus.us@SD" group-title="Comedy",Dry Bar Comedy (720p)
@@ -317,8 +317,6 @@ http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
 #EXTINF:-1 tvg-id="TheBeverlyHillbillies.us@CA" group-title="Comedy",The Beverly Hillbillies
 https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8
-#EXTINF:-1 tvg-id="TheChatShowChannel.uk@SD" group-title="Comedy",The Chat Show Channel (1080p)
-https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="TheChatShowChannel.uk@SD" group-title="Comedy",The Chat Show Channel (1080p)
 https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheConners.us@SD" group-title="Comedy",The Conners

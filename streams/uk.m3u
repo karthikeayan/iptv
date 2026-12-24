@@ -2,11 +2,11 @@
 #EXTINF:-1 tvg-id="CartoonNetwork.uk@SD" group-title="Animation",Cartoon Network (1080p)
 http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" group-title="Animation",Cartoon Network MENA (720p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.uk@SD" group-title="Animation",Cartoonito (576p)
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" group-title="Animation",Cartoonito MENA (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@EMEALiveEvent" group-title="Business",Bloomberg TV EMEA Live Event (720p)
 https://bloomberg.com/media-manifest/streams/eu-event.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@Europe" group-title="Business",Bloomberg TV Europe (720p)
@@ -26,13 +26,13 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD" group-title="Documentary",Animal Planet (720p)
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@SD" group-title="Documentary",Animal Planet Europe (540p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk@MiddleEast" group-title="Documentary",BBC Earth Middle East (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk@SD" group-title="Documentary",National Geographic Middle East (540p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk@SD" group-title="Documentary",National Geographic Wild Middle East (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" group-title="Education",iHypnosis TV (360p)
 https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-id="PBSAmerica.uk@SD" group-title="Education",PBS America (576p)
@@ -66,8 +66,6 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.
 https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel4.uk@UK" group-title="General",Channel 4 (576p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="DerTV.uk@SD" group-title="General",Der TV
-https://stream.berosat.live/hls/der-tv/der-tv.m3u8
 #EXTINF:-1 tvg-id="Eurochannel.uk@SD" group-title="General",Eurochannel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.186.240.164:9000/stream/54/index.m3u8
@@ -82,7 +80,7 @@ http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:-1 tvg-id="LatestTV.uk@SD" group-title="General",Latest TV (480p)
 https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk@MENA" group-title="Kids",BabyTV MENA (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 #EXTINF:-1 tvg-id="BlippiFriends.uk@SD" group-title="Kids",Blippi & Friends (720p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
 #EXTINF:-1 tvg-id="Boomerang.uk@SD" group-title="Kids",Boomerang (1080p)
@@ -167,12 +165,14 @@ https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.
 https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithWorldTV.uk@SD" group-title="Religious",Faith World TV (1080p)
 https://faithworldtv.abs.tv/1826926230/index.m3u8
-#EXTINF:-1 tvg-id="GODTV.uk@SD" group-title="Religious",GOD TV (396p)
+#EXTINF:-1 tvg-id="GODTV.uk@Asia" group-title="Religious",GOD TV Asia (396p)
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
-#EXTINF:-1 tvg-id="GODTV.uk@SD" group-title="Religious",GOD TV (576p)
+#EXTINF:-1 tvg-id="GODTV.uk@Asia" group-title="Religious",GOD TV Asia (576p)
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
-#EXTINF:-1 tvg-id="GODTVAsia.uk@SD" group-title="Religious",GOD TV Asia (576p)
+#EXTINF:-1 tvg-id="GODTV.uk@Asia" group-title="Religious",GOD TV Asia (576p)
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
+#EXTINF:-1 tvg-id="GODTV.uk@USA" group-title="Religious",GOD TV USA (720p)
+https://ott.god.tv/live/us/master.m3u8
 #EXTINF:-1 tvg-id="MiracleTV.uk@SD" group-title="Religious",Miracle TV (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MTA1World.uk@SD" group-title="Religious",MTA1 World (720p)
@@ -230,7 +230,7 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 #EXTINF:-1 tvg-id="talkSPORT.uk@SD" group-title="Sports",talkSPORT (1080p)
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="TravelChannelEMEA.uk@SD" group-title="Travel",Travel Channel EMEA (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 #EXTINF:-1 tvg-id="BritAsiaTV.uk@HD" group-title="Undefined",Brit Asia TV (1080p)
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-id="Pop.uk@SD" group-title="Undefined",Pop (1080p)

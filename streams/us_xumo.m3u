@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Motorvision.de@SD" group-title="Auto",Motorvision (1080p)
-https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
 #EXTINF:-1 tvg-id="ComedyDynamics.us@SD" group-title="Comedy",Comedy Dynamics (1080p)
 https://linear-903.frequency.stream/dist/xumo/903/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="NBCComedyVault.us@SD" group-title="Comedy",NBC Comedy Vault (1080p)

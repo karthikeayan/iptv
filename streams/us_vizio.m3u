@@ -397,8 +397,6 @@ https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/
 https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" group-title="Sports",Fubo Sports Network (1080p)
 https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fubo_sports_network_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="Overtime.us@SD" group-title="Sports",Overtime (1080p)
-https://25f6ebf6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fT3ZlcnRpbWVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="Pac12Insider.us@SD" group-title="Sports",Pac 12 Insider (720p)
 https://pac12-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PBRRidePass.us@SD" group-title="Sports",PBR Ride Pass (1080p) [Geo-blocked]
@@ -413,8 +411,6 @@ https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-
 https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="TennisChannel2.us@SD" group-title="Sports",Tennis Channel 2 (1080p)
 https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@US" group-title="Sports",World Poker Tour (1080p)
-https://amg00218-wptenterprisesi-worldpokertour-vizious-higoh.amagi.tv/playlist/amg00218-wptenterprisesi-worldpokertour-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="WBTV641.us@HD" group-title="Undefined",CBS 3 Charlotte NC (WBTV) (1080p) [Geo-blocked]
 https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="3TV.us@KTVK" group-title="Undefined",CBS 3 Phoenix AZ (KTVK) (1080p) [Geo-blocked]

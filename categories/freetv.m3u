@@ -333,6 +333,8 @@ https://bloomberg.com/media-manifest/streams/eu.m3u8
 https://cdn4.skygo.mn/live/disk1/BloombergMon/HLSv3-FTA/BloombergMon.m3u8
 #EXTINF:-1 tvg-name="BNT1" tvg-logo="https://i.imgur.com/7JU9b5j.png" tvg-id="BNT1.bg" tvg-chno="1" tvg-country="BG" group-title="Free-TV",BNT1
 https://shift03.isp.bg/BNT1_HD/index.m3u8
+#EXTINF:-1 tvg-name="BNT2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" tvg-id="BNT2.bg" tvg-chno="7" tvg-country="BG" group-title="Free-TV",BNT2
+https://shift03.isp.bg/BNT2_HD/index.m3u8
 #EXTINF:-1 tvg-name="BNT3" tvg-logo="https://i.imgur.com/pPpSJ4u.png" tvg-id="BNT3.bg" tvg-chno="64" tvg-country="BG" group-title="Free-TV",BNT3
 https://shift03.isp.bg/BNT3_HD/index.m3u8
 #EXTINF:-1 tvg-name="BNT4" tvg-logo="https://i.imgur.com/Lw8b3yu.png" tvg-id="BNT4.bg" tvg-country="BG" group-title="Free-TV",BNT4
@@ -2285,6 +2287,8 @@ https://rpn3.bozztv.com/albaniatv/Med7-TV7Tirana/index.m3u8
 https://tvs.kasumay.international/hls/radioalsace.m3u8
 #EXTINF:-1 tvg-name="TV Alsace International" tvg-logo="https://i.imgur.com/Xk7g2bW.png" tvg-id="TVAlsaceInternational.fr" tvg-chno="-" tvg-country="FR" group-title="Free-TV",TV Alsace International
 https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
+#EXTINF:-1 tvg-name="TV Apollon" tvg-logo="https://i.imgur.com/gUz2AjM.png" tvg-id="TVApollon.al" tvg-country="AL" group-title="Free-TV",TV Apollon Ⓢ
+https://live.apollon.tv/Apollon-Web/video.m3u8?token=tnt9u76reF0d1
 #EXTINF:-1 tvg-name="TV ASTA (720p)" tvg-logo="https://i.imgur.com/5g7lq9N.png" tvg-id="TVASTA.pl" tvg-chno="143" tvg-country="PL" group-title="Free-TV",TV ASTA (720p)
 https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV BRICS Chinese" tvg-logo="https://i.imgur.com/896132Z.png" tvg-id="TVBRICSChinese.cn" tvg-chno="1" tvg-country="CN" group-title="Free-TV",TV BRICS Chinese

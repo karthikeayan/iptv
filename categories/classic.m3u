@@ -57,6 +57,8 @@ https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8
 https://linear-899.frequency.stream/mt/vizio/899/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RiahTV.us@HD" group-title="Classic",Riah TV (720p)
 https://tv.riahstudio.com/live.m3u8
+#EXTINF:-1 tvg-id="TCM.us@East" group-title="Classic",TCM (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us@East" group-title="Classic",TCM East (432p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_3_1928000.m3u8
 #EXTINF:-1 tvg-id="TCM.us@East" group-title="Classic",TCM East (720p) [Geo-blocked]

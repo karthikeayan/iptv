@@ -142,6 +142,8 @@ http://201.207.54.159:8000/play/a0ea/index.m3u8
 http://177.234.247.66:9975/Enlace/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr@SD" group-title="Religious",Enlace (576p)
 http://186.33.57.100:8000/play/a15t/index.m3u8
+#EXTINF:-1 tvg-id="Enlace.cr@SD" group-title="Religious",Enlace (720p)
+https://streaming.onnethn.com/ENLACE/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.us@English" group-title="Religious",EWTN (720p) [Geo-blocked]
 https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.us@AfricaAsia" group-title="Religious",EWTN Africa-Asia (576p)
@@ -180,12 +182,14 @@ http://liveen24-manminglobal3.ktcdn.co.kr/liveen24/gcnus_1300k.stream/playlist.m
 https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
 #EXTINF:-1 tvg-id="GNNTV.jm@SD" group-title="Religious",GNN TV (1080p)
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8
-#EXTINF:-1 tvg-id="GODTV.uk@SD" group-title="Religious",GOD TV (396p)
+#EXTINF:-1 tvg-id="GODTV.uk@Asia" group-title="Religious",GOD TV Asia (396p)
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
-#EXTINF:-1 tvg-id="GODTV.uk@SD" group-title="Religious",GOD TV (576p)
+#EXTINF:-1 tvg-id="GODTV.uk@Asia" group-title="Religious",GOD TV Asia (576p)
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
-#EXTINF:-1 tvg-id="GODTVAsia.uk@SD" group-title="Religious",GOD TV Asia (576p)
+#EXTINF:-1 tvg-id="GODTV.uk@Asia" group-title="Religious",GOD TV Asia (576p)
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
+#EXTINF:-1 tvg-id="GODTV.uk@USA" group-title="Religious",GOD TV USA (720p)
+https://ott.god.tv/live/us/master.m3u8
 #EXTINF:-1 tvg-id="GodsLearningChannel.us@KPCBDT" group-title="Religious",God's Learning Channel (480p)
 https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8
 #EXTINF:-1 tvg-id="GoodLife45.us@SD" group-title="Religious",GoodLife 45 (720p) [Not 24/7]
@@ -325,6 +329,10 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u
 https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
 #EXTINF:-1 tvg-id="MissionAsia.au@SD" group-title="Religious",Mission Asia (1080p)
 https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MissionTV.us@SD" group-title="Religious",Mission TV (1080p) [Not 24/7]
+https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="MissionTV.us@SD" group-title="Religious",Mission TV (720p) [Not 24/7]
+http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="MorningCloudTV.ke@SD" group-title="Religious",Morning Cloud TV (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_026/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MorningCloudTV.ke@SD" group-title="Religious",Morning Cloud TV (720p)

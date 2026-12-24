@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4KidsTV.dz@SD" group-title="Kids",4Kids TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="BabySharkTV.us@SD" group-title="Kids",Baby Shark TV (1080p)
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BabySharkTV.us@SD" group-title="Kids",BABY SHARK TV (1080p)
@@ -71,8 +71,8 @@ http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.uk@SD" group-title="Kids",Nickelodeon (1080p)
 http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl@SD" group-title="Kids",Nicktoons Scandinavia (1080p)
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.us@East" group-title="Kids",Nickelodeon (1080p) [Not 24/7]
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 #EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" group-title="Kids",Ninja Kidz TV (1080p)
 https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" group-title="Kids",Ninja Kidz TV (1080p)
