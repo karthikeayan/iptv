@@ -99,7 +99,7 @@ https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
 https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8
 #EXTINF:-1 tvg-id="MidnightPulp.us@SD" group-title="Entertainment",Midnight Pulp (1080p)
 https://d18l78mi5ujmqr.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="NBCLX.us@SD" group-title="Entertainment",NBC LX Home (1080p)
+#EXTINF:-1 tvg-id="NBCLXHome.us@HD" group-title="Entertainment",NBC LX Home (1080p)
 https://dn7vkzd5khpp3.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="TMZ.us@SD" group-title="Entertainment",TMZ (1080p) [Geo-blocked]
 https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8

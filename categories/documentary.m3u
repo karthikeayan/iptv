@@ -9,16 +9,12 @@ https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AdventureEarth.de@SD" group-title="Documentary",Adventure Earth (720p)
 https://autentic-adventure-earth-1-gb.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericanHeroesChannel.us@SD" group-title="Documentary",American Heroes Channel (1080p)
-http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="AmericanHeroesChannel.us@SD" group-title="Documentary",American Heroes Channel (720p)
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD" group-title="Documentary",Animal Planet (720p)
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Documentary",Animal Planet (720p)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@SD" group-title="Documentary",Animal Planet Europe (540p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-id="Atlas.us@SD" group-title="Documentary",Atlas (480p)
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 #EXTINF:-1 tvg-id="AutenticHistory.de@SD" group-title="Documentary",Autentic History (1080p)
@@ -39,8 +35,8 @@ https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
 https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk@US" group-title="Documentary",BBC Earth (720p)
 https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.uk@MiddleEast" group-title="Documentary",BBC Earth Middle East (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 tvg-id="BBCFour.uk@UK" group-title="Documentary",BBC Four (1080p)
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk@UK" group-title="Documentary",BBC Four (720p) [Not 24/7]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BloombergOriginals.us@SD" group-title="Documentary",Bloomberg Originals (1080p)
@@ -154,8 +150,6 @@ https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 #EXTINF:-1 tvg-id="H2.bg@SD" group-title="Documentary",H2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a03r
-#EXTINF:-1 tvg-id="History.us@East" group-title="Documentary",History (360p)
-http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
 #EXTINF:-1 tvg-id="History.us@East" group-title="Documentary",History (720p)
 http://212.5.144.156:8080/history/index.m3u8
 #EXTINF:-1 tvg-id="HistoryAsia.us@SD" group-title="Documentary",History Asia (720p)
@@ -184,8 +178,6 @@ https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8
 http://88.212.7.14/live/id_hun/index.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscovery.us@East" group-title="Documentary",Investigation Discovery (1080p) [Geo-blocked]
 http://212.5.144.156:8080/id/index.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" group-title="Documentary",Investigation Discovery Europe (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-id="INWILD.nl@SD" group-title="Documentary",INWILD (1080p)
 https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="INWILD.nl@SD" group-title="Documentary",INWILD (1080p)
@@ -245,14 +237,8 @@ http://213.91.179.28:8000/play/a0ct
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.us@East" group-title="Documentary",National Geographic (720p)
 http://212.5.144.156:8080/natgeo/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.ro@HD" group-title="Documentary",National Geographic HD (1080i)
-http://92.83.151.161:8808/play/a042/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk@SD" group-title="Documentary",National Geographic Middle East (540p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.us@East" group-title="Documentary",National Geographic Wild (1080p)
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk@SD" group-title="Documentary",National Geographic Wild Middle East (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" group-title="Documentary",NatureTime (1080p)
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" group-title="Documentary",NatureTime (1080p)
@@ -267,10 +253,6 @@ https://jmp2.uk/plu-62cd9f1cda044a00077b8f41.m3u8
 https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8
 #EXTINF:-1 tvg-id="OnTheCase.us@UK" group-title="Documentary",On The Case
 https://jmp2.uk/plu-615af74dfe3d8e0007524511.m3u8
-#EXTINF:-1 tvg-id="OSNMezze.ae@SD" group-title="Documentary",OSN Mezze (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
-#EXTINF:-1 tvg-id="OxygenTrueCrime.us@East" group-title="Documentary",Oxygen True Crime (720p)
-http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAlienInvasion.de@GB" group-title="Documentary",Pluto TV Alien Invasion
 https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAmericanTrueCrime.de@GB" group-title="Documentary",Pluto TV American True Crime
@@ -309,8 +291,6 @@ https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8
 https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8
 #EXTINF:-1 tvg-id="PlutoTVVarldskrigen.se@SE" group-title="Documentary",Pluto TV Världskrigen
 https://jmp2.uk/plu-677d3ad04bd63600082f7c54.m3u8
-#EXTINF:-1 tvg-id="Reelz.us@SD" group-title="Documentary",Reelz (720p)
-http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8
 #EXTINF:-1 tvg-id="Reelz.us@SD" group-title="Documentary",Reelz (720p)
 https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="ReelzFamousInfamous.us@HD" group-title="Documentary",REELZ Famous & Infamous (1080p)

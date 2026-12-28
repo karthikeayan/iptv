@@ -125,13 +125,25 @@ https://livestream.telvue.com/nashuanh3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pla
 https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NMBTV.us@SD" group-title="Legislative",North Miami Beach TV (NMBTV) (North Miami Beach FL) (720p)
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie@SD" group-title="Legislative",Oireachtas TV Committee Room 1 (720p) [Not 24/7]
+https://cr1.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie@SD" group-title="Legislative",Oireachtas TV Committee Room 2 (720p) [Not 24/7]
+https://cr2.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie@SD" group-title="Legislative",Oireachtas TV Committee Room 3 (720p) [Not 24/7]
+https://cr3.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie@SD" group-title="Legislative",Oireachtas TV Committee Room 4 (720p) [Not 24/7]
+https://cr4.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie@SD" group-title="Legislative",Oireachtas TV Dail Eireann (720p) [Not 24/7]
+https://dail.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie@SD" group-title="Legislative",Oireachtas TV Seanad Eireann (720p) [Not 24/7]
+https://seanad.oireachtas.ie/hls.m3u8
 #EXTINF:-1 tvg-id="Olelo49.us@SD" group-title="Legislative",Olelo Community Media Channel 49 (720p)
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8
 #EXTINF:-1 tvg-id="Olelo54.us@SD" group-title="Legislative",Olelo Community Media Channel 54 (720p)
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_012/playlist.m3u8
-#EXTINF:-1 tvg-id="OntarioParliamentaryNetwork.ca@SD" group-title="Legislative",Ontario Parliamentary Network (720p)
+#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca@SD" group-title="Legislative",Ontario Parliamentary Network (720p)
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
-#EXTINF:-1 tvg-id="OntarioParliamentaryNetwork.ca@SD" group-title="Legislative",Ontario Parliamentary Network (720p)
+#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca@SD" group-title="Legislative",Ontario Parliamentary Network (720p)
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8
 #EXTINF:-1 tvg-id="OrangeGovernmentAccessTV.us@SD" group-title="Legislative",Orange Government Access TV (Orange CT) (720p)
 https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8

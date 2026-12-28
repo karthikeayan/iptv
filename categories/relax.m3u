@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="10Bold.au@Sydney" group-title="Relax",10 Bold Adelaide (1080p)
-https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 #EXTINF:-1 tvg-id="AdultSwimOffTheAir.us@SD" group-title="Relax",Adult Swim Off The Air (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8
 #EXTINF:-1 tvg-id="BetterLifeNatureChannel.us@SD" group-title="Relax",Better Life Nature Channel (480p)
@@ -14,7 +12,7 @@ https://webtvstream.bhtelecom.ba/funbox.m3u8
 https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-id="MyZenTV.fr@SD" group-title="Relax",MyZen TV (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="PleasantProgramming.us@HD" group-title="Relax",Pleasant Programming (1080p)
+#EXTINF:-1 tvg-id="PleasantProgrammingTheRobotMeditationChannel.us@HD" group-title="Relax",Pleasant Programming (1080p)
 https://hls.botflix.tv/pleasant-programming/index.m3u8
 #EXTINF:-1 tvg-id="ScreenDreams.us@SD" group-title="Relax",Screen Dreams (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240

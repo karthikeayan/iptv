@@ -8,7 +8,7 @@ English-language working channels only, grouped by category for easier browsing.
 https://raw.githubusercontent.com/karthikeayan/iptv/master/working_all.m3u
 ```
 
-**13622** English channels across **152** categories.
+**13497** English channels across **152** categories.
 
 ### 1080p+ only
 
@@ -18,7 +18,7 @@ Channels whose title advertises **1080p or higher** (2160p / 4K included). Strea
 https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
 ```
 
-**1584** HD channels across **31** categories.
+**1535** HD channels across **31** categories.
 
 #### 1080p+ by category
 
@@ -31,34 +31,34 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><th align="left">Category</th><th align="left">Channels</th><th align="left">URL</th></tr>
   </thead>
   <tbody>
-    <tr><td>General</td><td align="right">206</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/general.m3u</code></td></tr>
-    <tr><td>News</td><td align="right">191</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/news.m3u</code></td></tr>
-    <tr><td>Sports</td><td align="right">142</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/sports.m3u</code></td></tr>
-    <tr><td>Music</td><td align="right">129</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/music.m3u</code></td></tr>
-    <tr><td>Series</td><td align="right">129</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/series.m3u</code></td></tr>
-    <tr><td>Entertainment</td><td align="right">104</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/entertainment.m3u</code></td></tr>
+    <tr><td>General</td><td align="right">205</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/general.m3u</code></td></tr>
+    <tr><td>News</td><td align="right">185</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/news.m3u</code></td></tr>
+    <tr><td>Sports</td><td align="right">132</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/sports.m3u</code></td></tr>
+    <tr><td>Music</td><td align="right">130</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/music.m3u</code></td></tr>
+    <tr><td>Series</td><td align="right">128</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/series.m3u</code></td></tr>
+    <tr><td>Entertainment</td><td align="right">99</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/entertainment.m3u</code></td></tr>
     <tr><td>Religious</td><td align="right">97</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/religious.m3u</code></td></tr>
-    <tr><td>Documentary</td><td align="right">89</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/documentary.m3u</code></td></tr>
-    <tr><td>Movies</td><td align="right">74</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/movies.m3u</code></td></tr>
-    <tr><td>Kids</td><td align="right">65</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/kids.m3u</code></td></tr>
-    <tr><td>Undefined</td><td align="right">61</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/undefined.m3u</code></td></tr>
-    <tr><td>Lifestyle</td><td align="right">48</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/lifestyle.m3u</code></td></tr>
-    <tr><td>Outdoor</td><td align="right">45</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/outdoor.m3u</code></td></tr>
+    <tr><td>Documentary</td><td align="right">87</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/documentary.m3u</code></td></tr>
+    <tr><td>Movies</td><td align="right">64</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/movies.m3u</code></td></tr>
+    <tr><td>Kids</td><td align="right">60</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/kids.m3u</code></td></tr>
+    <tr><td>Undefined</td><td align="right">59</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/undefined.m3u</code></td></tr>
+    <tr><td>Lifestyle</td><td align="right">47</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/lifestyle.m3u</code></td></tr>
+    <tr><td>Outdoor</td><td align="right">46</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/outdoor.m3u</code></td></tr>
     <tr><td>Free-TV</td><td align="right">44</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/freetv.m3u</code></td></tr>
     <tr><td>Education</td><td align="right">43</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/education.m3u</code></td></tr>
     <tr><td>Business</td><td align="right">30</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/business.m3u</code></td></tr>
-    <tr><td>Comedy</td><td align="right">28</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/comedy.m3u</code></td></tr>
-    <tr><td>Animation</td><td align="right">27</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/animation.m3u</code></td></tr>
+    <tr><td>Comedy</td><td align="right">27</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/comedy.m3u</code></td></tr>
     <tr><td>Legislative</td><td align="right">27</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/legislative.m3u</code></td></tr>
+    <tr><td>Animation</td><td align="right">26</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/animation.m3u</code></td></tr>
     <tr><td>Culture</td><td align="right">25</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/culture.m3u</code></td></tr>
-    <tr><td>Cooking</td><td align="right">19</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/cooking.m3u</code></td></tr>
-    <tr><td>Shop</td><td align="right">17</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/shop.m3u</code></td></tr>
+    <tr><td>Cooking</td><td align="right">18</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/cooking.m3u</code></td></tr>
+    <tr><td>Shop</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/shop.m3u</code></td></tr>
     <tr><td>Weather</td><td align="right">15</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/weather.m3u</code></td></tr>
-    <tr><td>Relax</td><td align="right">14</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/relax.m3u</code></td></tr>
     <tr><td>Travel</td><td align="right">14</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/travel.m3u</code></td></tr>
-    <tr><td>Family</td><td align="right">13</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/family.m3u</code></td></tr>
-    <tr><td>Science</td><td align="right">11</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/science.m3u</code></td></tr>
+    <tr><td>Relax</td><td align="right">13</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/relax.m3u</code></td></tr>
+    <tr><td>Family</td><td align="right">12</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/family.m3u</code></td></tr>
     <tr><td>Auto</td><td align="right">10</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/auto.m3u</code></td></tr>
+    <tr><td>Science</td><td align="right">9</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/science.m3u</code></td></tr>
     <tr><td>Classic</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/classic.m3u</code></td></tr>
     <tr><td>Samsung TV Plus</td><td align="right">7</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/samsungtvplus.m3u</code></td></tr>
     <tr><td>Public</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories_1080/public.m3u</code></td></tr>
@@ -78,56 +78,56 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><th align="left">Category</th><th align="left">Channels</th><th align="left">URL</th></tr>
   </thead>
   <tbody>
-    <tr><td>Pluto TV</td><td align="right">2716</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/plutotv.m3u</code></td></tr>
-    <tr><td>Samsung TV Plus</td><td align="right">2609</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/samsungtvplus.m3u</code></td></tr>
+    <tr><td>Pluto TV</td><td align="right">2718</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/plutotv.m3u</code></td></tr>
+    <tr><td>Samsung TV Plus</td><td align="right">2612</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/samsungtvplus.m3u</code></td></tr>
     <tr><td>Free-TV</td><td align="right">1352</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/freetv.m3u</code></td></tr>
     <tr><td>Vidaa TV</td><td align="right">620</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/vidaatv.m3u</code></td></tr>
-    <tr><td>LG Channels</td><td align="right">472</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/lgchannels.m3u</code></td></tr>
-    <tr><td>News</td><td align="right">462</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/news.m3u</code></td></tr>
-    <tr><td>General</td><td align="right">449</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/general.m3u</code></td></tr>
-    <tr><td>Series</td><td align="right">432</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/series.m3u</code></td></tr>
+    <tr><td>LG Channels</td><td align="right">470</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/lgchannels.m3u</code></td></tr>
+    <tr><td>News</td><td align="right">459</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/news.m3u</code></td></tr>
+    <tr><td>General</td><td align="right">445</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/general.m3u</code></td></tr>
+    <tr><td>Series</td><td align="right">431</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/series.m3u</code></td></tr>
     <tr><td>Local Now | LᴏᴄᴀʟNᴏᴡ: More Cities</td><td align="right">356</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/localnowlnmorecities.m3u</code></td></tr>
-    <tr><td>Entertainment</td><td align="right">346</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/entertainment.m3u</code></td></tr>
     <tr><td>TCL Channel</td><td align="right">344</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/tclchannel.m3u</code></td></tr>
+    <tr><td>Entertainment</td><td align="right">338</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/entertainment.m3u</code></td></tr>
     <tr><td>Whale TV Plus</td><td align="right">303</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/whaletvplus.m3u</code></td></tr>
-    <tr><td>Sports</td><td align="right">302</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/sports.m3u</code></td></tr>
-    <tr><td>Movies</td><td align="right">271</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/movies.m3u</code></td></tr>
-    <tr><td>Religious</td><td align="right">234</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/religious.m3u</code></td></tr>
-    <tr><td>Music</td><td align="right">223</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/music.m3u</code></td></tr>
-    <tr><td>Kids</td><td align="right">204</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/kids.m3u</code></td></tr>
-    <tr><td>Plex</td><td align="right">191</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/plex.m3u</code></td></tr>
-    <tr><td>Documentary</td><td align="right">176</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/documentary.m3u</code></td></tr>
+    <tr><td>Sports</td><td align="right">285</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/sports.m3u</code></td></tr>
+    <tr><td>Movies</td><td align="right">250</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/movies.m3u</code></td></tr>
+    <tr><td>Religious</td><td align="right">235</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/religious.m3u</code></td></tr>
+    <tr><td>Music</td><td align="right">224</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/music.m3u</code></td></tr>
+    <tr><td>Kids</td><td align="right">189</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/kids.m3u</code></td></tr>
     <tr><td>Tubi</td><td align="right">171</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/tubi.m3u</code></td></tr>
-    <tr><td>Comedy</td><td align="right">165</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/comedy.m3u</code></td></tr>
+    <tr><td>Documentary</td><td align="right">166</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/documentary.m3u</code></td></tr>
     <tr><td>Xiaomi TV</td><td align="right">165</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/xiaomitv.m3u</code></td></tr>
-    <tr><td>Undefined</td><td align="right">160</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/undefined.m3u</code></td></tr>
+    <tr><td>Comedy</td><td align="right">163</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/comedy.m3u</code></td></tr>
+    <tr><td>Undefined</td><td align="right">158</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/undefined.m3u</code></td></tr>
+    <tr><td>Plex</td><td align="right">144</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/plex.m3u</code></td></tr>
     <tr><td>Amazon Fire TV Channels</td><td align="right">120</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/amazonfiretvchannels.m3u</code></td></tr>
-    <tr><td>Legislative</td><td align="right">95</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/legislative.m3u</code></td></tr>
+    <tr><td>Legislative</td><td align="right">101</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/legislative.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | LOCAL CHANNELS</td><td align="right">88</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreelocalchannels.m3u</code></td></tr>
-    <tr><td>Animation</td><td align="right">87</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/animation.m3u</code></td></tr>
-    <tr><td>The Roku Channel | TV & Entertainment</td><td align="right">85</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/therokuchanneltventertainment.m3u</code></td></tr>
-    <tr><td>Lifestyle</td><td align="right">82</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/lifestyle.m3u</code></td></tr>
+    <tr><td>The Roku Channel | TV & Entertainment</td><td align="right">86</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/therokuchanneltventertainment.m3u</code></td></tr>
+    <tr><td>Animation</td><td align="right">85</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/animation.m3u</code></td></tr>
+    <tr><td>Lifestyle</td><td align="right">83</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/lifestyle.m3u</code></td></tr>
     <tr><td>Education</td><td align="right">80</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/education.m3u</code></td></tr>
-    <tr><td>Outdoor</td><td align="right">64</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/outdoor.m3u</code></td></tr>
+    <tr><td>Outdoor</td><td align="right">65</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/outdoor.m3u</code></td></tr>
     <tr><td>XUMO</td><td align="right">60</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/xumo.m3u</code></td></tr>
-    <tr><td>Business</td><td align="right">59</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/business.m3u</code></td></tr>
     <tr><td>Culture</td><td align="right">59</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/culture.m3u</code></td></tr>
-    <tr><td>Classic</td><td align="right">57</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/classic.m3u</code></td></tr>
-    <tr><td>Cooking</td><td align="right">49</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/cooking.m3u</code></td></tr>
+    <tr><td>Business</td><td align="right">58</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/business.m3u</code></td></tr>
+    <tr><td>Classic</td><td align="right">56</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/classic.m3u</code></td></tr>
+    <tr><td>Cooking</td><td align="right">46</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/cooking.m3u</code></td></tr>
     <tr><td>XUMO | Local News</td><td align="right">46</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/xumolocalnews.m3u</code></td></tr>
-    <tr><td>Shop</td><td align="right">44</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/shop.m3u</code></td></tr>
+    <tr><td>Shop</td><td align="right">43</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/shop.m3u</code></td></tr>
     <tr><td>The Roku Channel | Sports</td><td align="right">43</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/therokuchannelsports.m3u</code></td></tr>
-    <tr><td>Travel</td><td align="right">42</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/travel.m3u</code></td></tr>
     <tr><td>Auto</td><td align="right">41</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/auto.m3u</code></td></tr>
+    <tr><td>Travel</td><td align="right">41</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/travel.m3u</code></td></tr>
     <tr><td>Vizio WatchFree</td><td align="right">38</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfree.m3u</code></td></tr>
-    <tr><td>Family</td><td align="right">37</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/family.m3u</code></td></tr>
+    <tr><td>Family</td><td align="right">35</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/family.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | CRIME</td><td align="right">33</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreecrime.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | SPORTS</td><td align="right">32</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreesports.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | MOVIES</td><td align="right">31</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreemovies.m3u</code></td></tr>
     <tr><td>Local Now | LᴏᴄᴀʟNᴏᴡ: Sports</td><td align="right">28</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/localnowlnsports.m3u</code></td></tr>
     <tr><td>The Roku Channel | News</td><td align="right">27</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/therokuchannelnews.m3u</code></td></tr>
-    <tr><td>Relax</td><td align="right">26</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/relax.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | EN ESPAÑOL</td><td align="right">26</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreeenespaol.m3u</code></td></tr>
+    <tr><td>Relax</td><td align="right">25</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/relax.m3u</code></td></tr>
     <tr><td>Weather</td><td align="right">24</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/weather.m3u</code></td></tr>
     <tr><td>Free-TV | VOD Movies (EN)</td><td align="right">23</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/freetvvodmoviesen.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | MUSIC</td><td align="right">22</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreemusic.m3u</code></td></tr>
@@ -139,12 +139,12 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>Vizio WatchFree | CREATORS</td><td align="right">18</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreecreators.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | FOOD + TRAVEL</td><td align="right">18</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreefoodtravel.m3u</code></td></tr>
     <tr><td>XUMO | News</td><td align="right">18</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/xumonews.m3u</code></td></tr>
-    <tr><td>Science</td><td align="right">17</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/science.m3u</code></td></tr>
     <tr><td>XUMO | Horror & Sci-Fi</td><td align="right">17</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/xumohorrorscifi.m3u</code></td></tr>
     <tr><td>Local Now</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/localnow.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | NATURE + SCIENCE</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreenaturescience.m3u</code></td></tr>
     <tr><td>XUMO | Home & Design</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/xumohomedesign.m3u</code></td></tr>
     <tr><td>XUMO | Latino</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/xumolatino.m3u</code></td></tr>
+    <tr><td>Science</td><td align="right">15</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/science.m3u</code></td></tr>
     <tr><td>The Roku Channel | Comedy</td><td align="right">15</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/therokuchannelcomedy.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | ENTERTAINMENT</td><td align="right">15</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreeentertainment.m3u</code></td></tr>
     <tr><td>Vizio WatchFree | HOME</td><td align="right">15</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/categories/viziowatchfreehome.m3u</code></td></tr>
@@ -248,12 +248,12 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
   <tbody>
     <tr><td>EXT | Firetv</td><td align="right">120</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_firetv.m3u</code></td></tr>
     <tr><td>EXT | FreeTv</td><td align="right">1412</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_free_tv.m3u</code></td></tr>
-    <tr><td>EXT | LgUs</td><td align="right">472</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_lg_us.m3u</code></td></tr>
+    <tr><td>EXT | LgUs</td><td align="right">470</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_lg_us.m3u</code></td></tr>
     <tr><td>EXT | Localnow</td><td align="right">541</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_localnow.m3u</code></td></tr>
-    <tr><td>EXT | Plex</td><td align="right">191</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_plex.m3u</code></td></tr>
-    <tr><td>EXT | PlutotvAll</td><td align="right">2716</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_plutotv_all.m3u</code></td></tr>
-    <tr><td>EXT | Roku</td><td align="right">262</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_roku.m3u</code></td></tr>
-    <tr><td>EXT | SamsungtvplusAll</td><td align="right">2609</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_samsungtvplus_all.m3u</code></td></tr>
+    <tr><td>EXT | Plex</td><td align="right">144</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_plex.m3u</code></td></tr>
+    <tr><td>EXT | PlutotvAll</td><td align="right">2718</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_plutotv_all.m3u</code></td></tr>
+    <tr><td>EXT | Roku</td><td align="right">263</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_roku.m3u</code></td></tr>
+    <tr><td>EXT | SamsungtvplusAll</td><td align="right">2612</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_samsungtvplus_all.m3u</code></td></tr>
     <tr><td>EXT | Tcl</td><td align="right">344</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_tcl.m3u</code></td></tr>
     <tr><td>EXT | Tubi</td><td align="right">171</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_tubi.m3u</code></td></tr>
     <tr><td>EXT | Vidaa</td><td align="right">620</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_vidaa.m3u</code></td></tr>
@@ -261,19 +261,20 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>EXT | Whaletvplus</td><td align="right">303</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_whaletvplus.m3u</code></td></tr>
     <tr><td>EXT | Xiaomi</td><td align="right">165</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_xiaomi.m3u</code></td></tr>
     <tr><td>EXT | Xumo</td><td align="right">359</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ext_xumo.m3u</code></td></tr>
-    <tr><td>🇦🇪 United Arab Emirates</td><td align="right">24</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ae.m3u</code></td></tr>
+    <tr><td>🇦🇪 United Arab Emirates</td><td align="right">12</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ae.m3u</code></td></tr>
     <tr><td>🇦🇬 Antigua and Barbuda</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ag.m3u</code></td></tr>
-    <tr><td>🇦🇷 Argentina</td><td align="right">4</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ar.m3u</code></td></tr>
+    <tr><td>🇦🇷 Argentina</td><td align="right">5</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ar.m3u</code></td></tr>
     <tr><td>🇦🇹 Austria</td><td align="right">12</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/at.m3u</code></td></tr>
-    <tr><td>🇦🇺 Australia</td><td align="right">37</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/au.m3u</code></td></tr>
+    <tr><td>🇦🇺 Australia</td><td align="right">32</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/au.m3u</code></td></tr>
     <tr><td>🇦🇺 Australia | Samsung</td><td align="right">46</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/au_samsung.m3u</code></td></tr>
     <tr><td>🇦🇼 Aruba</td><td align="right">7</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/aw.m3u</code></td></tr>
+    <tr><td>🇦🇿 Azerbaijan</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/az.m3u</code></td></tr>
     <tr><td>🇧🇧 Barbados</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bb.m3u</code></td></tr>
     <tr><td>🇧🇩 Bangladesh</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bd.m3u</code></td></tr>
     <tr><td>🇧🇪 Belgium</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/be.m3u</code></td></tr>
     <tr><td>🇧🇪 Belgium | Samsung</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/be_samsung.m3u</code></td></tr>
-    <tr><td>🇧🇬 Bulgaria</td><td align="right">6</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bg.m3u</code></td></tr>
-    <tr><td>🇧🇭 Bahrain</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bh.m3u</code></td></tr>
+    <tr><td>🇧🇬 Bulgaria</td><td align="right">5</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bg.m3u</code></td></tr>
+    <tr><td>🇧🇭 Bahrain</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bh.m3u</code></td></tr>
     <tr><td>🇧🇮 Burundi</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bi.m3u</code></td></tr>
     <tr><td>🇧🇳 Brunei</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bn.m3u</code></td></tr>
     <tr><td>🇧🇴 Bolivia</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bo.m3u</code></td></tr>
@@ -283,7 +284,7 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>🇧🇸 Bahamas</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bs.m3u</code></td></tr>
     <tr><td>🇧🇾 Belarus</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/by.m3u</code></td></tr>
     <tr><td>🇧🇿 Belize</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/bz.m3u</code></td></tr>
-    <tr><td>🇨🇦 Canada</td><td align="right">37</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ca.m3u</code></td></tr>
+    <tr><td>🇨🇦 Canada</td><td align="right">36</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ca.m3u</code></td></tr>
     <tr><td>🇨🇦 Canada | Pluto</td><td align="right">117</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ca_pluto.m3u</code></td></tr>
     <tr><td>🇨🇦 Canada | Samsung</td><td align="right">4</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ca_samsung.m3u</code></td></tr>
     <tr><td>🇨🇦 Canada | Stingray</td><td align="right">29</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ca_stingray.m3u</code></td></tr>
@@ -298,28 +299,28 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>🇨🇼 Curacao</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/cw.m3u</code></td></tr>
     <tr><td>🇨🇾 Cyprus</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/cy.m3u</code></td></tr>
     <tr><td>🇨🇿 Czech Republic</td><td align="right">6</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/cz.m3u</code></td></tr>
-    <tr><td>🇩🇪 Germany</td><td align="right">20</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/de.m3u</code></td></tr>
+    <tr><td>🇩🇪 Germany</td><td align="right">22</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/de.m3u</code></td></tr>
     <tr><td>🇩🇪 Germany | Pluto</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/de_pluto.m3u</code></td></tr>
     <tr><td>🇩🇰 Denmark</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/dk.m3u</code></td></tr>
     <tr><td>🇩🇰 Denmark | Pluto</td><td align="right">114</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/dk_pluto.m3u</code></td></tr>
     <tr><td>🇩🇰 Denmark | Samsung</td><td align="right">7</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/dk_samsung.m3u</code></td></tr>
     <tr><td>🇩🇴 Dominican Republic</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/do.m3u</code></td></tr>
-    <tr><td>🇩🇿 Algeria</td><td align="right">5</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/dz.m3u</code></td></tr>
+    <tr><td>🇩🇿 Algeria</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/dz.m3u</code></td></tr>
     <tr><td>🇪🇪 Estonia</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ee.m3u</code></td></tr>
     <tr><td>🇪🇬 Egypt</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/eg.m3u</code></td></tr>
     <tr><td>🇪🇷 Eritrea</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/er.m3u</code></td></tr>
-    <tr><td>🇪🇸 Spain</td><td align="right">18</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/es.m3u</code></td></tr>
+    <tr><td>🇪🇸 Spain</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/es.m3u</code></td></tr>
     <tr><td>🇪🇸 Spain | Pluto</td><td align="right">12</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/es_pluto.m3u</code></td></tr>
     <tr><td>🇪🇸 Spain | Rakuten</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/es_rakuten.m3u</code></td></tr>
     <tr><td>🇪🇸 Spain | Samsung</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/es_samsung.m3u</code></td></tr>
     <tr><td>🇪🇹 Ethiopia</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/et.m3u</code></td></tr>
     <tr><td>🇫🇮 Finland | Rakuten</td><td align="right">4</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/fi_rakuten.m3u</code></td></tr>
     <tr><td>🇫🇮 Finland | Samsung</td><td align="right">7</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/fi_samsung.m3u</code></td></tr>
-    <tr><td>🇫🇷 France</td><td align="right">29</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/fr.m3u</code></td></tr>
+    <tr><td>🇫🇷 France</td><td align="right">27</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/fr.m3u</code></td></tr>
     <tr><td>🇫🇷 France | Pluto</td><td align="right">10</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/fr_pluto.m3u</code></td></tr>
     <tr><td>🇫🇷 France | Rakuten</td><td align="right">5</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/fr_rakuten.m3u</code></td></tr>
-    <tr><td>🇫🇷 France | Traceplus</td><td align="right">10</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/fr_traceplus.m3u</code></td></tr>
-    <tr><td>🇬🇧 United Kingdom</td><td align="right">123</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/uk.m3u</code></td></tr>
+    <tr><td>🇫🇷 France | Traceplus</td><td align="right">11</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/fr_traceplus.m3u</code></td></tr>
+    <tr><td>🇬🇧 United Kingdom</td><td align="right">117</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/uk.m3u</code></td></tr>
     <tr><td>🇬🇧 United Kingdom | Bbc</td><td align="right">5</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/uk_bbc.m3u</code></td></tr>
     <tr><td>🇬🇧 United Kingdom | Pluto</td><td align="right">71</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/uk_pluto.m3u</code></td></tr>
     <tr><td>🇬🇧 United Kingdom | Rakuten</td><td align="right">29</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/uk_rakuten.m3u</code></td></tr>
@@ -336,14 +337,14 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>🇭🇹 Haiti</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ht.m3u</code></td></tr>
     <tr><td>🇭🇺 Hungary</td><td align="right">10</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/hu.m3u</code></td></tr>
     <tr><td>🇮🇩 Indonesia</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/id.m3u</code></td></tr>
-    <tr><td>🇮🇪 Ireland</td><td align="right">6</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ie.m3u</code></td></tr>
+    <tr><td>🇮🇪 Ireland</td><td align="right">11</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ie.m3u</code></td></tr>
     <tr><td>🇮🇱 Israel</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/il.m3u</code></td></tr>
-    <tr><td>🇮🇳 India</td><td align="right">136</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/in.m3u</code></td></tr>
+    <tr><td>🇮🇳 India</td><td align="right">137</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/in.m3u</code></td></tr>
     <tr><td>🇮🇳 India | Distro</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/in_distro.m3u</code></td></tr>
     <tr><td>🇮🇳 India | Doordarshan</td><td align="right">6</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/in_doordarshan.m3u</code></td></tr>
     <tr><td>🇮🇳 India | Pishow</td><td align="right">5</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/in_pishow.m3u</code></td></tr>
     <tr><td>🇮🇳 India | Samsung</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/in_samsung.m3u</code></td></tr>
-    <tr><td>🇮🇶 Iraq</td><td align="right">5</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/iq.m3u</code></td></tr>
+    <tr><td>🇮🇶 Iraq</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/iq.m3u</code></td></tr>
     <tr><td>🇮🇷 Iran</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ir.m3u</code></td></tr>
     <tr><td>🇮🇷 Iran | Wnslive</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ir_wnslive.m3u</code></td></tr>
     <tr><td>🇮🇹 Italy</td><td align="right">17</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/it.m3u</code></td></tr>
@@ -355,7 +356,7 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>🇰🇭 Cambodia</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/kh.m3u</code></td></tr>
     <tr><td>🇰🇳 Saint Kitts and Nevis</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/kn.m3u</code></td></tr>
     <tr><td>🇰🇷 South Korea</td><td align="right">17</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/kr.m3u</code></td></tr>
-    <tr><td>🇰🇼 Kuwait</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/kw.m3u</code></td></tr>
+    <tr><td>🇰🇼 Kuwait</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/kw.m3u</code></td></tr>
     <tr><td>🇰🇿 Kazakhstan</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/kz.m3u</code></td></tr>
     <tr><td>🇱🇧 Lebanon</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/lb.m3u</code></td></tr>
     <tr><td>🇱🇨 Saint Lucia</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/lc.m3u</code></td></tr>
@@ -378,7 +379,7 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>🇳🇬 Nigeria</td><td align="right">30</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ng.m3u</code></td></tr>
     <tr><td>🇳🇱 Netherlands</td><td align="right">19</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/nl.m3u</code></td></tr>
     <tr><td>🇳🇱 Netherlands | Samsung</td><td align="right">10</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/nl_samsung.m3u</code></td></tr>
-    <tr><td>🇳🇴 Norway</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/no.m3u</code></td></tr>
+    <tr><td>🇳🇴 Norway</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/no.m3u</code></td></tr>
     <tr><td>🇳🇴 Norway | Pluto</td><td align="right">95</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/no_pluto.m3u</code></td></tr>
     <tr><td>🇳🇴 Norway | Samsung</td><td align="right">7</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/no_samsung.m3u</code></td></tr>
     <tr><td>🇳🇵 Nepal</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/np.m3u</code></td></tr>
@@ -386,15 +387,15 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>🇳🇿 New Zealand | Samsung</td><td align="right">40</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/nz_samsung.m3u</code></td></tr>
     <tr><td>🇴🇲 Oman</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/om.m3u</code></td></tr>
     <tr><td>🇵🇬 Papua New Guinea</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/pg.m3u</code></td></tr>
-    <tr><td>🇵🇭 Philippines</td><td align="right">10</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ph.m3u</code></td></tr>
+    <tr><td>🇵🇭 Philippines</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ph.m3u</code></td></tr>
     <tr><td>🇵🇰 Pakistan</td><td align="right">14</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/pk.m3u</code></td></tr>
-    <tr><td>🇵🇱 Poland</td><td align="right">15</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/pl.m3u</code></td></tr>
+    <tr><td>🇵🇱 Poland</td><td align="right">14</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/pl.m3u</code></td></tr>
     <tr><td>🇵🇱 Poland | Rakuten</td><td align="right">18</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/pl_rakuten.m3u</code></td></tr>
     <tr><td>🇵🇷 Puerto Rico</td><td align="right">4</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/pr.m3u</code></td></tr>
     <tr><td>🇵🇸 Palestine</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ps.m3u</code></td></tr>
     <tr><td>🇵🇹 Portugal</td><td align="right">2</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/pt.m3u</code></td></tr>
-    <tr><td>🇶🇦 Qatar</td><td align="right">9</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/qa.m3u</code></td></tr>
-    <tr><td>🇷🇴 Romania</td><td align="right">32</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ro.m3u</code></td></tr>
+    <tr><td>🇶🇦 Qatar</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/qa.m3u</code></td></tr>
+    <tr><td>🇷🇴 Romania</td><td align="right">30</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ro.m3u</code></td></tr>
     <tr><td>🇷🇸 Serbia</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/rs.m3u</code></td></tr>
     <tr><td>🇷🇺 Russia</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ru.m3u</code></td></tr>
     <tr><td>🇷🇺 Russia | Bonustv</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ru_bonustv.m3u</code></td></tr>
@@ -402,16 +403,15 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>🇷🇺 Russia | Smotrim</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ru_smotrim.m3u</code></td></tr>
     <tr><td>🇷🇺 Russia | Tvbricks</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ru_tvbricks.m3u</code></td></tr>
     <tr><td>🇷🇼 Rwanda</td><td align="right">6</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/rw.m3u</code></td></tr>
-    <tr><td>🇸🇦 Saudi Arabia</td><td align="right">9</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sa.m3u</code></td></tr>
+    <tr><td>🇸🇦 Saudi Arabia</td><td align="right">8</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sa.m3u</code></td></tr>
     <tr><td>🇸🇪 Sweden</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/se.m3u</code></td></tr>
     <tr><td>🇸🇪 Sweden | Pluto</td><td align="right">114</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/se_pluto.m3u</code></td></tr>
     <tr><td>🇸🇪 Sweden | Samsung</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/se_samsung.m3u</code></td></tr>
-    <tr><td>🇸🇬 Singapore</td><td align="right">30</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sg.m3u</code></td></tr>
+    <tr><td>🇸🇬 Singapore</td><td align="right">27</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sg.m3u</code></td></tr>
     <tr><td>🇸🇰 Slovakia</td><td align="right">4</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sk.m3u</code></td></tr>
     <tr><td>🇸🇰 Slovakia | Antik</td><td align="right">13</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sk_antik.m3u</code></td></tr>
     <tr><td>🇸🇱 Sierra Leone</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sl.m3u</code></td></tr>
     <tr><td>🇸🇷 Suriname</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sr.m3u</code></td></tr>
-    <tr><td>🇸🇸 South Sudan</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ss.m3u</code></td></tr>
     <tr><td>🇸🇽 Sint Maarten</td><td align="right">4</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/sx.m3u</code></td></tr>
     <tr><td>🇹🇬 Togo</td><td align="right">1</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/tg.m3u</code></td></tr>
     <tr><td>🇹🇭 Thailand</td><td align="right">19</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/th.m3u</code></td></tr>
@@ -421,7 +421,7 @@ https://raw.githubusercontent.com/karthikeayan/iptv/master/working_1080.m3u
     <tr><td>🇹🇿 Tanzania</td><td align="right">3</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/tz.m3u</code></td></tr>
     <tr><td>🇺🇦 Ukraine</td><td align="right">6</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ua.m3u</code></td></tr>
     <tr><td>🇺🇬 Uganda</td><td align="right">12</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/ug.m3u</code></td></tr>
-    <tr><td>🇺🇸 United States</td><td align="right">673</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/us.m3u</code></td></tr>
+    <tr><td>🇺🇸 United States</td><td align="right">626</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/us.m3u</code></td></tr>
     <tr><td>🇺🇸 United States | 30A</td><td align="right">16</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/us_30a.m3u</code></td></tr>
     <tr><td>🇺🇸 United States | 3Abn</td><td align="right">7</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/us_3abn.m3u</code></td></tr>
     <tr><td>🇺🇸 United States | Abcnews</td><td align="right">20</td><td nowrap><code>https://raw.githubusercontent.com/karthikeayan/iptv/master/streams/us_abcnews.m3u</code></td></tr>
