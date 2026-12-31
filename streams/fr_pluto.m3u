@@ -7,6 +7,8 @@ https://jmp2.uk/plu-64c1093824ade50008bd117f.m3u8
 https://jmp2.uk/plu-5f8ecd9169d2d4000864a974.m3u8
 #EXTINF:-1 tvg-id="CBSNews247.us@SD" group-title="News",CBS News 24/7 (720p)
 https://jmp2.uk/plu-6231ec93779a9d00079ba8e2.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us@SD" group-title="News",CNN Headlines International
+https://jmp2.uk/plu-66c45b36a72e7b0008a2b291.m3u8
 #EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk@SD" group-title="Relax",Space Live
 https://jmp2.uk/plu-69b3db536c0414a7ecf564fb.m3u8
 #EXTINF:-1 tvg-id="Degrassi.us@US" group-title="Series",Degrassi

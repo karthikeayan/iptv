@@ -42,6 +42,8 @@ https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
 http://170.83.16.50/DW/index.m3u8
 #EXTINF:-1 tvg-id="DW.de@English" group-title="News",DW English (720p)
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="KTVEnglish.de@SD" group-title="Religious",K-TV English (1080p)
+https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8
 #EXTINF:-1 tvg-id="TELE5.de@SD" group-title="Undefined",TELE 5 (576p)
 #EXTVLCOPT:http-referrer=https://w1.hopslan.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36

@@ -107,6 +107,8 @@ https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8
 https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8
 #EXTINF:-1 tvg-id="Avatar.de@GB" group-title="Series",Avatar
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
+#EXTINF:-1 tvg-id="AXNAsia.sg@Singapore" group-title="Series",AXN Asia (720p)
+https://live.msnetworks.net/axn/master.m3u8
 #EXTINF:-1 tvg-id="BarRescue.us@CA" group-title="Series",Bar Rescue
 https://jmp2.uk/plu-655f2ee6c0fc88000877d26c.m3u8
 #EXTINF:-1 tvg-id="BarRescue.us@SD" group-title="Series",Bar Rescue

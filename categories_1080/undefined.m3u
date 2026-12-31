@@ -3,8 +3,6 @@
 https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 #EXTINF:-1 tvg-id="BritAsiaTV.uk@HD" group-title="Undefined",Brit Asia TV (1080p)
 https://hls.autopo.st/hls/britasiatv/index.m3u8
-#EXTINF:-1 tvg-id="WBTV641.us@HD" group-title="Undefined",CBS 3 Charlotte NC (WBTV) (1080p) [Geo-blocked]
-https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="3TV.us@KTVK" group-title="Undefined",CBS 3 Phoenix AZ (KTVK) (1080p) [Geo-blocked]
 https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="SpaceScienceNow.us@SD" group-title="Undefined",Cosmic Frontiers (1080p) [Geo-blocked]

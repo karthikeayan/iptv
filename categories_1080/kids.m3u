@@ -23,8 +23,6 @@ http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8
 https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8
 #EXTINF:-1 tvg-id="DisneyInternationalHD.in@SD" group-title="Kids",Disney International HD (1080p)
 http://58.147.140.106:8000/play/a0bi/index.m3u8
-#EXTINF:-1 tvg-id="DisneyXD.us@East" group-title="Kids",Disney XD (1080p)
-http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 #EXTINF:-1 tvg-id="HappyKids.us@SD" group-title="Kids",HappyKids (1080p)
 https://dil9xdvretp0f.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="HasbroLegends.us@SD" group-title="Kids",Hasbro Legends (1080p) [Geo-blocked]

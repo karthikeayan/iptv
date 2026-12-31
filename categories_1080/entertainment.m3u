@@ -39,21 +39,19 @@ http://23.237.104.106:8080/USA_BUZZR/index.m3u8
 https://buzzrota-ono.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Buzzr.us@SD" group-title="Entertainment",Buzzr (1080p) [Geo-blocked]
 https://buzzr-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Roar.us@WTVF" group-title="Entertainment",CBS 5 Nashville TN (WTVF) (1080p)
-https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CelebTVUK.uk@HD" group-title="Entertainment",Celeb TV UK (1080p)
 https://tv.phil.rocks/live/stream.m3u8
-#EXTINF:-1 tvg-id="Circle.us@SD" group-title="Entertainment",Circle (1080p)
+#EXTINF:-1 tvg-id="CircleCountry.us@SD" group-title="Entertainment",Circle Country (1080p)
 https://circle-roku.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Circle.us@SD" group-title="Entertainment",Circle (1080p)
+#EXTINF:-1 tvg-id="CircleCountry.us@SD" group-title="Entertainment",Circle Country (1080p)
 https://circle-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Circle.us@SD" group-title="Entertainment",Circle (1080p)
+#EXTINF:-1 tvg-id="CircleCountry.us@SD" group-title="Entertainment",Circle Country (1080p)
 https://vizioaaaa-circle-vizio-ydmfg.amagi.tv/playlist/vizioAAAA-circle-vizio/playlist.m3u8
-#EXTINF:-1 tvg-id="Circle.us@SD" group-title="Entertainment",Circle (1080p)
+#EXTINF:-1 tvg-id="CircleCountry.us@SD" group-title="Entertainment",Circle Country (1080p)
 https://circle-xumo.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Circle.us@SD" group-title="Entertainment",Circle (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CircleCountry.us@SD" group-title="Entertainment",Circle Country (1080p) [Geo-blocked]
 https://amg00432-circletvfast-amg00432c1-cineverse-us-1112.playouts.now.amagi.tv/playlist/amg00432-circletv-circletv-cineverseus/playlist.m3u8
-#EXTINF:-1 tvg-id="Circle.us@SD" group-title="Entertainment",Circle (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CircleCountry.us@SD" group-title="Entertainment",Circle Country (1080p) [Geo-blocked]
 https://circle-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Comet.us@SD" group-title="Entertainment",Comet (1080p)
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
@@ -69,6 +67,8 @@ http://45.171.64.30:6060/play/a032/index.m3u8
 https://d9069ugodwkju.cloudfront.net/Merit_Street.m3u8
 #EXTINF:-1 tvg-id="E.us@East" group-title="Entertainment",E! (1080p)
 http://23.237.104.106:8080/USA_E/index.m3u8
+#EXTINF:-1 tvg-id="E4.uk@SD" group-title="Entertainment",E4 (1080p)
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
 #EXTINF:-1 tvg-id="ElectricNow.us@SD" group-title="Entertainment",ElectricNOW (1080p) [Geo-blocked]
 https://pb-aexv6wqzkg929.akamaized.net/ElectricNOW.m3u8
 #EXTINF:-1 tvg-id="ElectricNow.us@SD" group-title="Entertainment",ElectricNow (1080p) [Geo-blocked]
@@ -177,6 +177,8 @@ https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Colombia" group-title="Entertainment",TNT Latin America Colombia (1080p)
 http://181.78.211.244:8005/play/a09g/index.m3u8
+#EXTINF:-1 tvg-id="UniversalReality.us@SD" group-title="Entertainment",Universal Reality (1080p)
+http://45.130.161.15:8000/play/a03h/index.m3u8
 #EXTINF:-1 tvg-id="WipeoutXtra.us@SD" group-title="Entertainment",Wipeout Xtra (1080p)
 https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="WipeoutXtra.us@SD" group-title="Entertainment",Wipeout Xtra (1080p)
